@@ -1,0 +1,348 @@
+shipment number,batch_id,SM Action,Status,Final Status,Final Action
+INBSHIP13651,BATCH0009191,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13789,BATCH0009338,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13551,BATCH0009059,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13906,BATCH0009695,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13927,BATCH0009207,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13651,BATCH0009259,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13986,BATCH0009861,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009700,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13818,BATCH0009718,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13752,BATCH0009726,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13820,BATCH0009509,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13733,BATCH0009513,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13654,BATCH0009231,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13859,BATCH0009406,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13793,BATCH0009777,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13789,BATCH0009635,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13906,BATCH0009646,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13695,BATCH0008731,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13662,BATCH0009264,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009740,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13720,BATCH0009515,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13984,BATCH0009323,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13752,BATCH0009280,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13821,BATCH0009851,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13832,BATCH0009792,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13650,BATCH0009260,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13610,BATCH0009119,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13563,BATCH0009129,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009638,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13691,BATCH0009705,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13773,BATCH0009414,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13651,BATCH0009256,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009680,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13862,BATCH0009313,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13751,BATCH0009727,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13476,BATCH0008902,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13939,BATCH0009737,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13727,BATCH0009440,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13820,BATCH0009866,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13834,BATCH0009788,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13551,BATCH0009044,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13820,BATCH0009591,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13725,BATCH0009464,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13860,BATCH0009382,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13773,BATCH0009555,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13695,BATCH0009384,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13925,BATCH0009620,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13903,BATCH0009789,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13773,BATCH0009385,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13901,BATCH0009781,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13777,BATCH0009369,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13777,BATCH0009410,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13916,BATCH0009791,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13651,BATCH0008990,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13906,BATCH0009696,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13870,BATCH0009714,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13759,BATCH0009371,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13879,BATCH0009353,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13834,BATCH0009433,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13789,BATCH0009654,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13987,BATCH0009319,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13873,BATCH0009708,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13832,BATCH0009755,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13871,BATCH0009290,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13871,BATCH0009456,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13768,BATCH0009494,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13525,BATCH0008766,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13767,BATCH0009449,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13594,BATCH0009108,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13848,BATCH0009519,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13844,BATCH0009598,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13701,BATCH0009249,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13925,BATCH0009496,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13757,BATCH0009643,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13751,BATCH0009470,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13685,BATCH0009373,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13553,BATCH0008940,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13759,BATCH0009504,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13789,BATCH0009445,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13849,BATCH0009595,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13834,BATCH0009776,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13935,BATCH0008859,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13615,BATCH0009276,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13688,BATCH0009233,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13862,BATCH0009547,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13927,BATCH0009771,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13938,BATCH0009023,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13777,BATCH0004252,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13523,BATCH0009024,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13525,BATCH0008877,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13525,BATCH0008876,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13733,BATCH0009697,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13575,BATCH0009105,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13808,BATCH0009557,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13551,BATCH0009017,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13851,BATCH0009843,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13525,BATCH0008874,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13759,BATCH0009499,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13909,BATCH0009724,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13885,BATCH0009318,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13751,BATCH0009431,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13892,BATCH0009814,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13551,BATCH0008905,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13621,BATCH0009217,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13628,BATCH0009030,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13759,BATCH0009345,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13854,BATCH0009936,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13844,BATCH0009435,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13696,BATCH0009528,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13658,BATCH0009427,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13832,BATCH0009796,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13727,BATCH0009437,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13628,BATCH0009027,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13651,BATCH0009230,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13714,BATCH0009112,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13886,BATCH0009623,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13759,BATCH0009712,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13789,BATCH0009667,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13860,BATCH0009351,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13683,BATCH0009120,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13727,BATCH0009336,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13800,BATCH0009198,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13646,BATCH0009237,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13682,BATCH0009234,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13797,BATCH0009090,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13832,BATCH0009762,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13913,BATCH0009915,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13751,BATCH0009333,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13607,BATCH0009042,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13804,BATCH0009994,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13921,BATCH0009832,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13751,BATCH0009619,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13751,BATCH0009405,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13843,BATCH0009293,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13628,BATCH0009028,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13765,BATCH0009516,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13721,BATCH0009321,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13791,BATCH0009466,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13791,BATCH0009428,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13835,BATCH0009463,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13941,BATCH0009752,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13724,BATCH0009206,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13705,BATCH0009282,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13834,BATCH0009807,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13640,BATCH0009571,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13765,BATCH0009537,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13773,BATCH0009489,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13834,BATCH0009808,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13551,BATCH0008998,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13691,BATCH0009340,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13857,BATCH0009890,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13809,BATCH0009421,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13782,BATCH0009285,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13615,BATCH0009253,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13674,BATCH0009279,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13858,BATCH0009931,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13841,BATCH0009275,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13821,BATCH0009655,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13876,BATCH0009181,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13789,BATCH0009236,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13910,BATCH0009689,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13822,BATCH0009707,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13720,BATCH0009348,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13834,BATCH0009860,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13722,BATCH0009320,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13832,BATCH0009893,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13735,BATCH0009610,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13777,BATCH0009745,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13827,BATCH0009824,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13928,BATCH0009497,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009580,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13928,BATCH0009542,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13853,BATCH0009746,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13910,BATCH0009665,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13715,BATCH0009330,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13888,BATCH0009534,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13727,BATCH0009393,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP14005,BATCH0009622,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009418,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13910,BATCH0009769,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13751,BATCH0009536,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13837,BATCH0009238,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13806,BATCH0009672,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13663,BATCH0009124,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13707,BATCH0009162,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13752,BATCH0009560,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13769,BATCH0009629,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13818,BATCH0009648,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13921,BATCH0009664,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13784,BATCH0009274,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13789,BATCH0009736,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13915,BATCH0009459,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13615,BATCH0009223,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13641,BATCH0009502,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13750,BATCH0009710,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13996,BATCH0009693,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13779,BATCH0009407,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13759,BATCH0009561,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13738,BATCH0009649,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13727,BATCH0009296,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13809,BATCH0009471,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13621,BATCH0009185,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13773,BATCH0009422,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13809,BATCH0009716,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13872,BATCH0009477,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13765,BATCH0009394,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13875,BATCH0009142,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13982,BATCH0009512,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13871,BATCH0009324,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13525,BATCH0009066,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13628,BATCH0009031,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13860,BATCH0009514,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13696,BATCH0009400,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13881,BATCH0009401,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009404,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009420,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13777,BATCH0009362,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13871,BATCH0009317,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009365,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13751,BATCH0009335,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13751,BATCH0009358,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13929,BATCH0009094,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13834,BATCH0009138,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13803,BATCH0009482,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13733,BATCH0009487,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13842,BATCH0009283,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13832,BATCH0009856,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13651,BATCH0009190,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13651,BATCH0009212,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13551,BATCH0008974,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13836,BATCH0009813,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13793,BATCH0009199,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13912,BATCH0009653,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13813,BATCH0009432,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13777,BATCH0005055,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13809,BATCH0009266,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13645,BATCH0009521,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13832,BATCH0009892,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13695,BATCH0009176,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13476,BATCH0009019,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13684,BATCH0009250,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13793,BATCH0009251,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009845,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13777,BATCH0009413,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13727,BATCH0009419,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13678,BATCH0009083,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13720,BATCH0008744,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13642,BATCH0009232,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP14006,BATCH0009821,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13856,BATCH0009906,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13904,BATCH0009461,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13921,BATCH0009556,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP14004,BATCH0009846,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13980,BATCH0009930,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13977,BATCH0009929,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13694,BATCH0009286,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13820,BATCH0009510,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13773,BATCH0009425,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13824,BATCH0009109,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13785,BATCH0009326,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13852,BATCH0009550,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13720,BATCH0009343,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13996,BATCH0009728,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13918,BATCH0009297,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13708,BATCH0008811,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13841,BATCH0009524,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13841,BATCH0009344,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP14072,BATCH0009816,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13860,BATCH0009122,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13719,BATCH0009332,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13724,BATCH0009205,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13809,BATCH0009284,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13651,BATCH0009379,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13752,BATCH0009559,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13651,BATCH0009387,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13832,BATCH0009511,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13651,BATCH0009226,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13976,BATCH0009862,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13880,BATCH0009357,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13752,BATCH0009219,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13808,BATCH0009659,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13651,BATCH0009213,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13476,BATCH0008989,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13834,BATCH0009738,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13841,BATCH0009315,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13773,BATCH0009331,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13733,BATCH0009144,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13553,BATCH0008964,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13668,BATCH0009263,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13716,BATCH0009153,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13696,BATCH0009486,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13777,BATCH0009395,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP14058,BATCH0009920,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13940,BATCH0009852,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13539,BATCH0008734,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13746,BATCH0009278,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13720,BATCH0009092,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13910,BATCH0009632,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13849,BATCH0009564,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13871,BATCH0009614,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13651,BATCH0009136,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13751,BATCH0009687,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13437,BATCH0008986,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13844,BATCH0009312,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13650,BATCH0009262,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13855,BATCH0009733,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13651,BATCH0009396,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13525,BATCH0008674,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13720,BATCH0009085,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13744,BATCH0009679,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13789,BATCH0009678,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13789,BATCH0009539,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13804,BATCH0009604,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13998,BATCH0010049,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13765,BATCH0009479,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13733,BATCH0009478,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13773,BATCH0009417,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13637,BATCH0009271,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13695,BATCH0008980,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13728,BATCH0009211,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13718,BATCH0009012,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13752,BATCH0009590,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13834,BATCH0009829,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13727,BATCH0009488,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13902,BATCH0009783,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13773,BATCH0009476,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested
+INBSHIP13551,BATCH0008870,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13902,BATCH0009835,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13686,BATCH0009247,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13877,BATCH0009281,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13789,BATCH0009593,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13860,BATCH0009548,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13921,BATCH0009660,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13934,BATCH0009644,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13909,BATCH0009725,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13616,BATCH0009087,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13880,BATCH0009355,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP14055,BATCH0009863,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13937,BATCH0009356,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13831,BATCH0009645,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13936,BATCH0009454,Yellow1:Not Released_SM to pick and update status,Not Released,Not Released,Yellow1:Not Released_SM to pick and update status
+INBSHIP13871,BATCH0009451,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13777,BATCH0009426,Green1:Released by Supplier(Copy BOL available on VP),Released,Not Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13809,BATCH0008983,Yellow2:Not Released_Pending Vendor release to FFWP,Not Released,Not Released,Yellow2:Not Released_Pending Vendor release to FFWP
+INBSHIP13983,BATCH0009616,Green1:Released by Supplier(Copy BOL available on VP),Released,Released,Green1:Released by Supplier(Copy BOL available on VP)
+INBSHIP13710,BATCH0009146,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL",Not Released,Not Released,"Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL"
+INBSHIP13860,BATCH0009533,Red0:Not Released_Paid but not Received_POP requested,Not Released,Not Released,Red0:Not Released_Paid but not Received_POP requested

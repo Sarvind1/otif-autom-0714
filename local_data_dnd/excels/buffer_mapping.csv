@@ -1,0 +1,36 @@
+Stage,Days,Overrides,Days (Old)
+A. Anti PO Line,0,0,0
+B. Compliance Blocked,0,0,0
+C. Shipped,0,0,0
+D. Master Data Blocker,0,0,0
+01. PO Approval Pending,0,0,0
+02. Supplier Confirmation Pending,0,0,0
+03. PI Upload Pending,0,0,1
+04. PI Approval Pending,0,0,2
+05. PI Payment Pending,0,0,5
+06. Packaging Pending,0,0,0
+07. Transperancy Label Pending,0,0,0
+08. PRD Pending,0,0,2
+09. Under Production,0,1,0
+10. PRD Confirmation Pending,0,0,1
+11. IM Sign-Off Pending,0,0,2
+12. Ready for Batching Pending,0,0,1
+13. Batch Creation Pending,0,0,1
+14. SM Sign-Off Pending,0,0,4
+15. CI Approval Pending,0,0,1
+16. CI Payment Pending,0,0,3
+17. QC Schedule Pending,0,0,2
+18. FFW Booking Missing,0,0,1
+19. Supplier Pickup Date Pending,0,0,3
+20. Pre Pickup Check,0,0,2
+21. FOB Pickup Pending,0,0,0
+22. Non FOB Pickup Pending,0,0,0
+23. INB Creation Pending,0,0,7
+24. Mark In-Transit Pending,0,0,3
+25. BL Approval Pending,0,0,1
+26. BL Payment Pending - In Transit,0,0,5
+27. BL Payment Pending - Arrived,0,0,3
+28. Telex Release Pending,0,0,1
+29. Stock Delivery Pending,0,0,12
+30. Stock Receiving Pending,0,0,5
+31. Dispute - PO Closing Pending,0,0,30

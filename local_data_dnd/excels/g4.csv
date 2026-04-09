@@ -1,0 +1,18 @@
+batch_id,SM G4 Status,Final Dispute/Blocker,Final Status
+BATCH0010267,Yellow_pending AI pre-validatation,,No G4 Blocker Mentioned
+BATCH0010257,Yellow_pending AI pre-validatation,,No G4 Blocker Mentioned
+BATCH0010252,Green_Shipping Docs. Automation Pass,"AI validation error, exporter name issue","AI validation error, exporter name issue"
+BATCH0010273,Yellow_Missing AI email,,No G4 Blocker Mentioned
+BATCH0010225,Green_Shipping Docs. Automation Pass,AI validation error for exporter name,AI validation error for exporter name
+BATCH0010234,Red_AI Validation Blocker_Tech Issue,AI validation error for Master Carton Dimension,AI validation error for Master Carton Dimension
+BATCH0010269,Yellow_pending AI pre-validatation,,No G4 Blocker Mentioned
+BATCH0010255,Green_Shipping Docs. Automation Pass,,No G4 Blocker Mentioned
+BATCH0010271,Yellow_Missing AI email,,No G4 Blocker Mentioned
+BATCH0010265,Green_Shipping Docs. Automation Pass,,No G4 Blocker Mentioned
+BATCH0010256,Green_Shipping Docs. Automation Pass,,No G4 Blocker Mentioned
+BATCH0010258,Green_Shipping Docs. Automation Pass,,No G4 Blocker Mentioned
+BATCH0010206,Yellow_pending AI pre-validatation,,No G4 Blocker Mentioned
+BATCH0010253,Green_Shipping Docs. Automation Pass,,No G4 Blocker Mentioned
+BATCH0010238,Yellow_pending AI pre-validatation,,No G4 Blocker Mentioned
+BATCH0010268,Green_Shipping Docs. Automation Pass,,No G4 Blocker Mentioned
+BATCH0010272,Yellow_Missing AI email,,No G4 Blocker Mentioned

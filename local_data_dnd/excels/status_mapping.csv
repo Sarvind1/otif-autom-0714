@@ -1,0 +1,89 @@
+Status,Sub Status,Accountable,Responsible,Status#,Reporting Status
+A. Anti PO Line,A. Anti PO Line,,,A,00. Anti + Blocked
+B. Compliance Blocked,B. Compliance Blocked,Muneera Patton,Stefanie Gomes,B,00. Anti + Blocked
+C. Shipped,C. Shipped,,,C,00. Anti + Blocked
+D. Master Data Blocker,D. Master Data Blocker,Chetan Sharma,CM,D,00. Anti + Blocked
+01. PO Approval Pending,01a. Not Approved,Chetan Sharma,CM,1,01. Pre Production
+01. PO Approval Pending,01b. Rejected,Angela Chen,CM,1,01. Pre Production
+02. Supplier Confirmation Pending,02a. Not Available on VP,Kavya Eluru,Kavya Eluru,2,01. Pre Production
+02. Supplier Confirmation Pending,02b. Not Confirmed,Angela Chen,CM,2,01. Pre Production
+02. Supplier Confirmation Pending,02c. Rejected,Angela Chen,CM,2,01. Pre Production
+03. PI Upload Pending,03. PI Upload Pending,Teresa Xiong,SM,3,01. Pre Production
+04. PI Approval Pending,04a. SM Review Pending,Teresa Xiong,SM,4,01. Pre Production
+04. PI Approval Pending,04b. Accounting Approval Pending,Teresa Xiong,SM,4,01. Pre Production
+05. PI Payment Pending,05a. Approved,Chetan Sharma,Nicolo Serani,5,01. Pre Production
+05. PI Payment Pending,05b. Pending Approval,Chetan Sharma,Chetan Sharma,5,01. Pre Production
+05. PI Payment Pending,05c. Rejected,Teresa Xiong,SM,5,01. Pre Production
+05. PI Payment Pending,05d. Missing in Payrun,Chetan Sharma,Chetan Sharma,5,01. Pre Production
+06. Packaging Pending,06a. EAN Pending,Darren Fernandes,August Engler,6,01. Pre Production
+06. Packaging Pending,06b. SCM Check Pending,Darren Fernandes,Darren Fernandes,6,01. Pre Production
+06. Packaging Pending,06c. Compliance Check Pending,Muneera Patton,Stefanie Gomes,6,01. Pre Production
+06. Packaging Pending,06d. Label Creation Pending,Darren Fernandes,Darren Fernandes,6,01. Pre Production
+06. Packaging Pending,06e. Compliance Approval Pending,Muneera Patton,Stefanie Gomes,6,01. Pre Production
+06. Packaging Pending,06f. NPD 1st PO,Darren Fernandes,Darren Fernandes,6,01. Pre Production
+07. Transperancy Label Pending,07a. Missing in File,Chetan Paliwal,Chetan Paliwal,7,01. Pre Production
+07. Transperancy Label Pending,07b. Label Pending,Chetan Paliwal,Chetan Paliwal,7,01. Pre Production
+08. PRD Pending,08. PRD Pending,Vivian Gao,SM,8,01. Pre Production
+09. Under Production,09a. No Dependency,,,9,02. Under Production
+09. Under Production,09b. Production Delayed,Chinmay Bahulikar,Chinmay Bahulikar,9,02. Under Production
+09. Under Production,09c. Delay Agreed,,,9,02. Under Production
+10. PRD Confirmation Pending,10a. PRD Confirmation Pending,Vivian Gao,SM,10,02. Under Production
+10. PRD Confirmation Pending,10b. PRD Confirmed,,,10,02. Under Production
+11. IM Sign-Off Pending ,11a. Compliance Pending,Muneera Patton,Stefanie Gomes,11,03. Sign Off
+11. IM Sign-Off Pending ,11b. HS Code Missing,Muneera Patton,Muneera Patton,11,03. Sign Off
+11. IM Sign-Off Pending ,11c. Sign-Off Pending,Ramdas Kamath,IM,11,03. Sign Off
+12. Ready for Batching Pending,12. Ready for Batching Pending,Joey Wang,SM,12,03. Sign Off
+13. Batch Creation Pending,13a. WH Type: AMZ,Ramdas Kamath,IM,13,03. Sign Off
+13. Batch Creation Pending,13b. WH Type: 3PL,Ramdas Kamath,IM,13,03. Sign Off
+14. SM Sign-Off Pending,14a. Documents Missing,Joey Wang,SM,14,03. Sign Off
+14. SM Sign-Off Pending,14b. SM Sign-Off Missing,Joey Wang,SM,14,03. Sign Off
+14. SM Sign-Off Pending,14c. FFW Sign-Off Missing,Arvid Gottschall,FFW,14,03. Sign Off
+15. CI Approval Pending,15. CI Approval Pending,Teresa Xiong,SM,15,04. CI + QC
+16. CI Payment Pending,16a. Approved,Chetan Sharma,Nicolo Serani,16,04. CI + QC
+16. CI Payment Pending,16b. Pending Approval,Chetan Sharma,Chetan Sharma,16,04. CI + QC
+16. CI Payment Pending,16c. Rejected,Teresa Xiong,SM,16,04. CI + QC
+16. CI Payment Pending,16d. Missing in Payrun,Chetan Sharma,Chetan Sharma,16,04. CI + QC
+17. QC Schedule Pending,17a. QC Schedule Missing,Muneera Patton,Young Cao,17,04. CI + QC
+17. QC Schedule Pending,17b. QC Scheduled - Future,,,17,04. CI + QC
+18. FFW Booking Missing,18. FFW Booking Missing,Arvid Gottschall,FFW,18,04. CI + QC
+19. Supplier Pickup Date Pending,19a. Booking Form Not Sent,Akanksha Singh,Akanksha Singh,19,04. CI + QC
+19. Supplier Pickup Date Pending,19b. SPD Missing,Joey Wang,SM,19,04. CI + QC
+19. Supplier Pickup Date Pending,19c. Future SPD - 7+ Days,,,19,04. CI + QC
+19. Supplier Pickup Date Pending,19d. SPD Blocked,Joey Wang,SM,19,04. CI + QC
+20. Pre Pickup Check,20a. QC Release Missing,Muneera Patton,Young Cao,20,05. Pickup + Shipping
+20. Pre Pickup Check,20b. FOB Date Missing,Arvid Gottschall,FFW,20,05. Pickup + Shipping
+20. Pre Pickup Check,20c. Future SPD - <7 Days,,,20,05. Pickup + Shipping
+21. FOB Pickup Pending,21a. FOB Date in Past,Joey Wang,SM,21,05. Pickup + Shipping
+21. FOB Pickup Pending,21b. FOB Date in <2 Days,Joey Wang,SM,21,05. Pickup + Shipping
+21. FOB Pickup Pending,21c. FOB Date in Future,,,21,05. Pickup + Shipping
+22. Non FOB Pickup Pending,22a. No Dependency,,,22,05. Pickup + Shipping
+22. Non FOB Pickup Pending,22b. Procurement Dependency,Joey Wang,SM,22,05. Pickup + Shipping
+22. Non FOB Pickup Pending,22c. FFW Dependency,Arvid Gottschall,FFW,22,05. Pickup + Shipping
+23. INB Creation Pending,23a. Gate In Pending,Arvid Gottschall,FFW,23,05. Pickup + Shipping
+23. INB Creation Pending,23b. Gate In Done,Arvid Gottschall,FFW,23,05. Pickup + Shipping
+24. Mark In-Transit Pending,24a. Not Shipped,Arvid Gottschall,FFW,24,06. On Sea
+24. Mark In-Transit Pending,24b. Shipped,Arvid Gottschall,FFW,24,06. On Sea
+25. BL Approval Pending,25a. Shipped - <5 Days Ago,Teresa Xiong,SM,25,06. On Sea
+25. BL Approval Pending,25b. Shipped - 5+ Days Ago,Teresa Xiong,SM,25,06. On Sea
+26. BL Payment Pending - In Transit,26a. Approved,Chetan Sharma,Nicolo Serani,26,06. On Sea
+26. BL Payment Pending - In Transit,26b. Pending Approval,,,26,06. On Sea
+26. BL Payment Pending - In Transit,26c. Rejected,Teresa Xiong,SM,26,06. On Sea
+26. BL Payment Pending - In Transit,26d. Missing in Payrun,Chetan Sharma,Chetan Sharma,26,06. On Sea
+27. BL Payment Pending - Arrived,27a. Approved,Chetan Sharma,Nicolo Serani,27,06. On Sea
+27. BL Payment Pending - Arrived,27b. Pending Approval,Chetan Sharma,Chetan Sharma,27,06. On Sea
+27. BL Payment Pending - Arrived,27c. Rejected,Teresa Xiong,SM,27,06. On Sea
+27. BL Payment Pending - Arrived,27d. Missing in Payrun,Chetan Sharma,Chetan Sharma,27,06. On Sea
+28. Telex Release Pending,28a. In Transit - Supplier Pending,Joey Wang,SM,28,06. On Sea
+28. Telex Release Pending,28b. In Transit - SM Pending,Joey Wang,SM,28,06. On Sea
+28. Telex Release Pending,28c. In Transit - FFW Pending,Muazam Shahzad,Muazam Shahzad,28,06. On Sea
+28. Telex Release Pending,28d. Arrived - Supplier Pending,Joey Wang,SM,28,06. On Sea
+28. Telex Release Pending,28e. Arrived - SM Pending,Joey Wang,SM,28,06. On Sea
+28. Telex Release Pending,28f. Arrived - FFW Pending,Muazam Shahzad,Muazam Shahzad,28,06. On Sea
+28. Telex Release Pending,28g. Released - Not Arrived,,,28,06. On Sea
+29. Stock Delivery Pending,29a. WH Type: AMZ,Muazam Shahzad,Muazam Shahzad,29,07. Arrived
+29. Stock Delivery Pending,29b. WH Type: 3PL,Muazam Shahzad,Muazam Shahzad,29,07. Arrived
+29. Stock Delivery Pending,29c. Incoterm DDP/DAP,Joey Wang,SM,29,07. Arrived
+30. Stock Receiving Pending,30a. WH Type: AMZ,Muazam Shahzad,3PL,30,07. Arrived
+30. Stock Receiving Pending,30b. WH Type: 3PL,Muazam Shahzad,3PL,30,07. Arrived
+31. Dispute - PO Closing Pending,31a. WH Type: AMZ,Muazam Shahzad,3PL,31,07. Arrived
+31. Dispute - PO Closing Pending,31b. WH Type: 3PL,Muazam Shahzad,3PL,31,07. Arrived

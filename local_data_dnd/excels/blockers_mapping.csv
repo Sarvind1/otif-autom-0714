@@ -1,0 +1,207 @@
+Blocker Stage,Blocker bucket,POC
+ PRD , 1. Done , NA 
+ PRD ," 1. Vendor input on VP, Pending IM to approve PRD ", IM 
+ PRD , 2_Tech issue , Elena Anufrieva 
+ PRD , 2_PRD Missing caused by split lines , SM 
+ PRD , 2_PRD Missing caused by replaced PO , SM 
+ PRD , 2_PRD Missing caused by IM removed PRD , SM 
+ PRD , 3_Blocker_Anti PO/ Ship delay , Yasmine Younes 
+ PRD ," 3_Blocker_Packaging status-compliant but with error, require correction ", SM 
+ PRD , 3_Blocker_Pending IM to check and split lines , IM 
+ PRD , 3_Blocker_Request to produce entire PO together , IM 
+ PRD , 3_Blocker_Request to group production with other PO/Pending blocker with other PO , CM 
+ PRD , 3_Blocker_Purchasing dispute_pending CM/NPD team to fix , CM 
+ PRD ," 3_Blocker_Unclear product element(material,color,size etc.) ", Stefanie Gomes 
+ PRD , 3_Blocker_Packaging blocker , SM 
+ PRD , 3_Blocker_PO pending PPS approval , Stefanie Gomes 
+ PRD , 3_Blocker_Missing passed testing before production , CM 
+ PRD , 3_Blocker_anti-dumping blocker , CM 
+ PRD , 3_Blocker_vendor does not agree to start production due to late/ no shipment for previous order , Chetan Sharma 
+ PRD , 3. Blocker-Wrong prepayment status , SM 
+ PRD , 4_Pending Vendor Response , SM 
+ PRD , 4_Awaiting Vendor Pre-payment Confirmation , SM 
+ PRD , 4_Requested PM_PO to be cancelled , Vivian Gao 
+ PRD , 5_Shipped (Vivian to bulkupload) , Vivian Gao 
+ PRD , Anti PO Expected , Yasmine Younes 
+ PRD , 3. Blocker-Due to US shipment hold , SM 
+ PRD , No PRD Blocker Mentioned , SM 
+ PRD , Not in PRD Sheet , Chetan Paliwal 
+ PRD , 3. Blocker-Compliance issue , Stefanie Gomes 
+ G2 , PRD delay , SM 
+ CPRD , Packaging Pending , Darren Fernandes 
+ CPRD , Prepayment Pending , Teresa Xiong 
+ CPRD , Vendor Portal Issue , Elena Anufrieva 
+ CPRD , Transparency Label Pending , Darren Fernandes 
+ CPRD , PRD should be Removed , Elena Anufrieva 
+ CPRD , Compliance Issue , Stefanie Gomes 
+ CPRD , Supplier Negotiation Issue , SM 
+ CPRD , Anti PO Issue , Yasmine Younes 
+ CPRD , Supplier Delay , SM 
+ CPRD , Anti Dumping , CM 
+ CPRD , Payment Issue , Yasmine Younes 
+ CPRD , Due to US shipment hold , SM 
+ CPRD , Tech blocker , Elena Anufrieva 
+ CPRD , No CPRD Blocker Mentioned , SM 
+ CPRD , Not in CPRD Sheet , Chetan Paliwal 
+ G2 , G2_Anti Flag Issue , Yasmine Younes 
+ G2 , G2_Please Remove IM signoff , IM 
+ G2 , G2_PRD to Update , SM 
+ G2 , G2_CPRD to Update , SM 
+ G2 , G2_Request IM Signoff , IM 
+ G2 , G2_Resignoff quantity per loading plan , IM 
+ G2 , G2_Split Not Agreed , IM 
+ G2 , Add back to batch_Shipped , IM 
+ G2 , G2_Location 3PL_CN1 Dispute , IM 
+ G2 , Chetan_Pending CI payment , Chetan Sharma 
+ G2 , Payment Blocker , Yasmine Younes 
+ G2 , G2_Anti-PO issue , Yasmine Younes 
+ G2 , Anti-PO Issue , Yasmine Younes 
+ G2 , Pending T-label , Darren Fernandes 
+ G2 , PT term need to be changed due to vendor can not get export insurance for RGA Epsilon LLC , Chetan Sharma 
+ G2 , vendor reuqest to sign off entire PO , IM 
+ G2 , No G2 Blocker Mentioned , SM 
+ G2 , Not in G2 Sheet , Chetan Paliwal 
+ G4 , G4_Anti Flag Issue , Yasmine Younes 
+ G4 , G4_Anti-Dumping Issue , CM 
+ G4 , G4_Batch to be Updated , IM 
+ G4 , G4_FBA Label Issue , IM 
+ G4 , G4_Please Inactive Batch , IM 
+ G4 , VP Tech Issue , Elena Anufrieva 
+ G4 , No G4 Blocker Mentioned , SM 
+ G4 , G4_PRD to Update , Vivian Gao 
+ G4 , Not in G4 Sheet , Chetan Paliwal 
+ QC , QC scheduled , NA 
+ QC , QC released , NA 
+ QC , QC rework , Young Cao 
+ QC , No QC Blocker Mentioned , Young Cao 
+ QC , Pending QI documents , Young Cao 
+ QC , Not applicable , Young Cao 
+ QC , Not in QC Sheet , Young Cao 
+ SPD , Production Delay , SM 
+ SPD , Pending CI Payment , Teresa Xiong 
+ SPD , Pending Payments (other POs) , Yasmine Younes 
+ SPD , Issue with Product Testing , Stefanie Gomes 
+ SPD , Issue with Quality Inspection , Young Cao 
+ SPD , Anti Dumping Product Issue , CM 
+ SPD , Export Documentation Issue , SM 
+ SPD , Anti issue , Yasmine Younes 
+ SPD , Vendor Non-responsive , Chinmay Bahulikar 
+ SPD , Already picked up , SM 
+ SPD , Booking issue , Arvid Gottschall 
+ SPD , Batch Cancelled/PO closed , IM 
+ SPD , FFWP not contacted supplier(Booking) , Arvid Gottschall 
+ SPD , Supplier not responsive (Booking) , SM 
+ SPD , Supplier not responsive (Pickup) , SM 
+ SPD , SPD delay (SM) , SM 
+ SPD , SPD delay (QC) , Young Cao 
+ SPD , Export Document issue , SM 
+ SPD , Other Anti PO blocker , Yasmine Younes 
+ SPD , Other CI Blocker , Yasmine Younes 
+ SPD , Pending CI Receiving Approval , SM 
+ SPD , SPD process on hold for US PO , SM 
+ SPD , No SPD Blocker Mentioned , SM 
+ SPD , Not in SPD Sheet , Chetan Paliwal 
+ Pickup , 1.Document Validation Pending , Navneet Singh 
+ Pickup , 1.1.Documents Rejected , Navneet Singh 
+ Pickup , 2.Documents Validated , Arvid Gottschall 
+ Pickup , 3.Batch sent to FFW , Arvid Gottschall 
+ Pickup , 4.Batch in Operation , Arvid Gottschall 
+ Pickup , 4.1.Pickup Blocker , Arvid Gottschall 
+ Pickup , 4.2.Pickup date in the future , Arvid Gottschall 
+ Pickup , 5.Batch Picked Up , Arvid Gottschall 
+ Pickup , 6.Batch Gated In , Arvid Gottschall 
+ Pickup , 7.Batch Shipped , Arvid Gottschall 
+ Pickup , 8.MIT , Arvid Gottschall 
+ Pickup , Batch Inactive , Arvid Gottschall 
+ Pickup , 9.Arrival <7days , Arvid Gottschall 
+ Pickup , 10.Arrived - Pending delivery , Arvid Gottschall 
+ Pickup , 11.Delivered , Arvid Gottschall 
+ Pickup , Cargo Picked(SM) , Arvid Gottschall 
+ Pickup , No FFW Comment Mentioned , Arvid Gottschall 
+ Pickup , Not in FFW Sheet , Arvid Gottschall 
+ Telex , Green1:Released by Supplier(Copy BOL available on VP) , NA 
+ Telex , Green2: Telex Not Required for Non-Ocean/Domestic shipment , SM 
+ Telex , Green3: Telex Not Required_Stored at CN Bonded Warehouse , SM 
+ Telex , Yellow1:Not Released_SM to pick and update status , SM 
+ Telex , Yellow2:Not Released_Pending Vendor release to FFWP , SM 
+ Telex ," Yellow3:Batch level Released by vendor itself, Pending FFWP share MBL/OBL ", Muazam Shahzad 
+ Telex , Red0:Not Released_Paid but not Received_POP requested , SM 
+ Telex , Red1:Not Released_Bill Not Open , Teresa Xiong 
+ Telex , Red2:Not Released_Bill Open but UnPaid , Chetan Sharma 
+ Telex , Red3:Not Released_Other Bill Open but unpaid/Escalated , Chetan Sharma 
+ Telex , Red4:Not Released_Release is Blocked by Anti-POs , Yasmine Younes 
+ Telex , Grey1:Not ready for action_Cargo Not Picked , Arvid Gottschall 
+ Telex , Grey3: Arrival > 14d , SM 
+ Telex ," Grey2:Not ready for action_Cargo Picked, Not Shipped(missing ATA） ", Arvid Gottschall 
+ Telex , No Telex Blocker Mentioned , Joey Wang 
+ Telex , Not in Telex Sheet , Chetan Paliwal 
+ Telex , Booking In-process , Navneet Singh 
+ Telex , Missing/Incorrect Documents , SM 
+ Telex , RFQ Floated , Arvid Gottschall 
+ Telex , Delay due to INCOTERM Change , IM 
+ Telex , Shipping Schedule Awaited , Arvid Gottschall 
+ Telex , Estimated Departure Confirmed , Arvid Gottschall 
+ Telex , CRD in Future , SM 
+ Telex , CCRD Delayed , SM 
+ Telex , Supplier Response Awaited , SM 
+ Telex , QC Awaited , Young Cao 
+ Telex , CI Payment Blocker , Chetan Sharma 
+ Telex , FFW Partner Delay , Arvid Gottschall 
+ Telex , Picked , Arvid Gottschall 
+ Telex , In Transit , Muazam Shahzad 
+ Telex ," Telex Awaited, Pending Payment ", Chetan Sharma 
+ Telex ," Telex Awaited, Payment Cleared ", Muazam Shahzad 
+ Telex , Under Customs Exams , Muazam Shahzad 
+ Telex , Customs Cleared - Not Available Yet , Muazam Shahzad 
+ Telex , Discharge from Port Awaited , Muazam Shahzad 
+ Telex , Not Released from CFS , Muazam Shahzad 
+ Telex , Appointment Awaited - 3PL , Muazam Shahzad 
+ Telex , Appointment Awaited - AMZ , Muazam Shahzad 
+ Telex , Appointment Confirmed , Muazam Shahzad 
+ Telex , Re-route Shipment , Muazam Shahzad 
+ Telex , Delivered , Muazam Shahzad 
+ Telex , Payment Blocker (Freight Partner) , Muazam Shahzad 
+ Telex , API Issue , Muazam Shahzad 
+ Telex ," ERP issue, Not able to receive INBSHIP ", Muazam Shahzad 
+ Telex , Shipment Lost - FFW Partner , Muazam Shahzad 
+ Telex , Shipment Entry Rejected , Muazam Shahzad 
+ Telex , Shipment will go under distruction , Muazam Shahzad 
+ Telex , Cancelled , Muazam Shahzad 
+ Telex , LM - Mexico Shipment , Muazam Shahzad 
+ Telex , No FFW Telex Blocker Mentioned , Muazam Shahzad 
+ Telex , Not in FFW Telex Sheet , Muazam Shahzad 
+ Pickup Blocker , Pending Supplier Response , SM 
+ Pickup Blocker , Export Docs Issue , SM 
+ Pickup Blocker , QC Blocker , Young Cao 
+ Pickup Blocker , Batch Cancelled , IM 
+ Pickup Blocker , Pending CRD at FFW's warehouse , Arvid Gottschall 
+ Pickup Blocker , Hold by Razor , Arvid Gottschall 
+ Compliance , Blocked - PO to be Closed , CM 
+ Compliance , Awaiting Supplier Response , SM 
+ Compliance , Awaiting Sample , SM 
+ Compliance , Compliance Approved , NA 
+ Compliance , Missing HubSpot Data , Stefanie Gomes 
+ Compliance , Awaiting Test Reports , Stefanie Gomes 
+ Compliance , No Compliance Blocker Mentioned , Stefanie Gomes 
+ Compliance , Not in Compliance Sheet , Stefanie Gomes 
+ Compliance , Compliance Blocker Resolved , Stefanie Gomes 
+ PI , Not in PI Sheet , Chetan Paliwal 
+ PI , No PI Blocker Mentioned , SM 
+ PI , Pending Chetan_PO entity issue , Chetan Sharma 
+ PO , Not floated on VP , Kavya Eluru 
+ G4 , signoff blocked by other Anti-Issue , Yasmine Younes 
+ PI , Pending CM_NS PO shared W/supplier but not confirmed , CM 
+ Master Data , Cancel PO , CM 
+ Master Data , Reroute or Cancel , IM 
+ Master Data , On Hold , Yujue Wang 
+ Master Data , Repack to Compliant Carton Size , CM 
+ G4 , PO entity nned to be updated , Chetan Sharma 
+ G4 , Item Master Data Incorrect , Joey Wang 
+ PI , Pending SM_Pending vendor submission , SM 
+ G4 , PO entity need to be updated , Chetan Sharma 
+ G4 , Incorrect Item Master Data , Chetan Sharma 
+ G4 ," inactive entity, pending new PO ", Chetan Sharma 
+ PI , Pending CM_PO to be closed , CM 
+ G4 ," AI validation error for exporter name, HS code ", Kavya Eluru 
+ PI , Pending CM_PO dispute , CM 
+ G4 , AI validation error for exporter name , Kavya Eluru 

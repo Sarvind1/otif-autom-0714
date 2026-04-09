@@ -1,0 +1,1883 @@
+Shipment Number,Telex Released/Not Released,Standard Remarks,Final Status,Final Blocker Status
+INBSHIP7131,Released,Cancelled,Released,Cancelled
+INBSHIP7947,Released,Delivered,Released,Delivered
+INBSHIP8595,Released,Cancelled,Released,Cancelled
+INBSHIP8771,Released,Cancelled,Released,Cancelled
+INBSHIP8812,Released,Cancelled,Released,Cancelled
+INBSHIP8942,Released,Cancelled,Released,Cancelled
+INBSHIP8950,Released,Cancelled,Released,Cancelled
+INBSHIP9009,Released,Delivered,Released,Delivered
+INBSHIP9018,Released,Delivered,Released,Delivered
+INBSHIP9019,Released,Delivered,Released,Delivered
+INBSHIP9297,Not Released,Cancelled,Not Released,Cancelled
+INBSHIP9312,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP9321,Released,Cancelled,Released,Cancelled
+INBSHIP9453,Released,Delivered,Released,Delivered
+INBSHIP9465,Released,Delivered,Released,Delivered
+INBSHIP9495,Released,Delivered,Released,Delivered
+INBSHIP9590,Released,Delivered,Released,Delivered
+INBSHIP9647,Released,Delivered,Released,Delivered
+INBSHIP9691,Released,Delivered,Released,Delivered
+INBSHIP9711,Released,Delivered,Released,Delivered
+INBSHIP9733,Released,Delivered,Released,Delivered
+INBSHIP9734,Released,Delivered,Released,Delivered
+INBSHIP9737,Released,Delivered,Released,Delivered
+INBSHIP9841,Released,Delivered,Released,Delivered
+INBSHIP9926,Released,Delivered,Released,Delivered
+INBSHIP9940,Released,Delivered,Released,Delivered
+INBSHIP9988,Released,Delivered,Released,Delivered
+INBSHIP10026,Released,Delivered,Released,Delivered
+INBSHIP10073,Released,Delivered,Released,Delivered
+INBSHIP10077,Released,Delivered,Released,Delivered
+INBSHIP10084,Released,Delivered,Released,Delivered
+INBSHIP10092,Released,Delivered,Released,Delivered
+INBSHIP10133,Released,Delivered,Released,Delivered
+INBSHIP10155,Released,Delivered,Released,Delivered
+INBSHIP10181,Released,Delivered,Released,Delivered
+INBSHIP10189,Released,Delivered,Released,Delivered
+INBSHIP10190,Released,Delivered,Released,Delivered
+INBSHIP10200,Released,Delivered,Released,Delivered
+INBSHIP10201,Released,Delivered,Released,Delivered
+INBSHIP10220,Released,Delivered,Released,Delivered
+INBSHIP10305,Released,Delivered,Released,Delivered
+INBSHIP10308,Released,Delivered,Released,Delivered
+INBSHIP10341,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP10352,Released,Delivered,Released,Delivered
+INBSHIP10430,Released,Delivered,Released,Delivered
+INBSHIP10431,Released,Delivered,Released,Delivered
+INBSHIP10435,Released,Delivered,Released,Delivered
+INBSHIP10454,Released,Delivered,Released,Delivered
+INBSHIP10476,Released,Delivered,Released,Delivered
+INBSHIP10515,Released,Delivered,Released,Delivered
+INBSHIP10569,Released,Delivered,Released,Delivered
+INBSHIP10570,Released,Delivered,Released,Delivered
+INBSHIP10571,Released,Delivered,Released,Delivered
+INBSHIP10572,Released,Delivered,Released,Delivered
+INBSHIP10576,Released,Delivered,Released,Delivered
+INBSHIP10577,Released,Delivered,Released,Delivered
+INBSHIP10578,Released,Delivered,Released,Delivered
+INBSHIP10601,Released,Delivered,Released,Delivered
+INBSHIP10610,Released,Delivered,Released,Delivered
+INBSHIP10611,Released,Delivered,Released,Delivered
+INBSHIP10613,Released,Delivered,Released,Delivered
+INBSHIP10614,Released,Delivered,Released,Delivered
+INBSHIP10617,Released,Delivered,Released,Delivered
+INBSHIP10654,Released,Delivered,Released,Delivered
+INBSHIP10666,Released,Delivered,Released,Delivered
+INBSHIP10684,Released,Delivered,Released,Delivered
+INBSHIP10695,Released,Delivered,Released,Delivered
+INBSHIP10735,Released,Delivered,Released,Delivered
+INBSHIP10736,Released,Delivered,Released,Delivered
+INBSHIP10741,Released,Delivered,Released,Delivered
+INBSHIP10756,Released,Delivered,Released,Delivered
+INBSHIP10772,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP10773,Released,Delivered,Released,Delivered
+INBSHIP10774,Released,Cancelled,Released,Cancelled
+INBSHIP10779,Released,Delivered,Released,Delivered
+INBSHIP10783,Released,Delivered,Released,Delivered
+INBSHIP10786,Released,Delivered,Released,Delivered
+INBSHIP10795,Released,Delivered,Released,Delivered
+INBSHIP10796,Released,Delivered,Released,Delivered
+INBSHIP10801,Released,Delivered,Released,Delivered
+INBSHIP10804,Released,Delivered,Released,Delivered
+INBSHIP10814,Released,Delivered,Released,Delivered
+INBSHIP10819,Released,Delivered,Released,Delivered
+INBSHIP10823,Released,Delivered,Released,Delivered
+INBSHIP10825,Released,Delivered,Released,Delivered
+INBSHIP10829,Released,Delivered,Released,Delivered
+INBSHIP10834,Released,Delivered,Released,Delivered
+INBSHIP10835,Released,Delivered,Released,Delivered
+INBSHIP10840,Released,Delivered,Released,Delivered
+INBSHIP10849,Released,Delivered,Released,Delivered
+INBSHIP10853,Released,Delivered,Released,Delivered
+INBSHIP10865,Released,Delivered,Released,Delivered
+INBSHIP10945,Released,Delivered,Released,Delivered
+INBSHIP10947,Released,Delivered,Released,Delivered
+INBSHIP10948,Released,Delivered,Released,Delivered
+INBSHIP10949,Released,Delivered,Released,Delivered
+INBSHIP10950,Released,Delivered,Released,Delivered
+INBSHIP10952,Released,Delivered,Released,Delivered
+INBSHIP10953,Released,Delivered,Released,Delivered
+INBSHIP10954,Released,Delivered,Released,Delivered
+INBSHIP10955,Released,Delivered,Released,Delivered
+INBSHIP10959,Released,Delivered,Released,Delivered
+INBSHIP10965,Released,Delivered,Released,Delivered
+INBSHIP10987,Released,Delivered,Released,Delivered
+INBSHIP10997,Released,Delivered,Released,Delivered
+INBSHIP11000,Released,Delivered,Released,Delivered
+INBSHIP11014,Released,Delivered,Released,Delivered
+INBSHIP11016,Released,Delivered,Released,Delivered
+INBSHIP11017,Released,Delivered,Released,Delivered
+INBSHIP11031,Released,Delivered,Released,Delivered
+INBSHIP11060,Released,Delivered,Released,Delivered
+INBSHIP11068,Released,Delivered,Released,Delivered
+INBSHIP11073,Released,Delivered,Released,Delivered
+INBSHIP11080,Released,Delivered,Released,Delivered
+INBSHIP11105,Released,Delivered,Released,Delivered
+INBSHIP11106,Released,Delivered,Released,Delivered
+INBSHIP11107,Released,Delivered,Released,Delivered
+INBSHIP11111,Released,Delivered,Released,Delivered
+INBSHIP11112,Released,Delivered,Released,Delivered
+INBSHIP11113,Released,Delivered,Released,Delivered
+INBSHIP11115,Released,Delivered,Released,Delivered
+INBSHIP11116,Released,Delivered,Released,Delivered
+INBSHIP11118,Released,Delivered,Released,Delivered
+INBSHIP11121,Released,Delivered,Released,Delivered
+INBSHIP11131,Released,Delivered,Released,Delivered
+INBSHIP11132,Released,Delivered,Released,Delivered
+INBSHIP11151,Released,Delivered,Released,Delivered
+INBSHIP11153,Released,Delivered,Released,Delivered
+INBSHIP11158,Released,Delivered,Released,Delivered
+INBSHIP11159,Released,Delivered,Released,Delivered
+INBSHIP11166,Released,Delivered,Released,Delivered
+INBSHIP11173,Released,Delivered,Released,Delivered
+INBSHIP11179,Released,Delivered,Released,Delivered
+INBSHIP11184,Released,Delivered,Released,Delivered
+INBSHIP11188,Released,Delivered,Released,Delivered
+INBSHIP11191,Released,Delivered,Released,Delivered
+INBSHIP11192,Released,Delivered,Released,Delivered
+INBSHIP11197,Released,Delivered,Released,Delivered
+INBSHIP11198,Released,Delivered,Released,Delivered
+INBSHIP11218,Released,Delivered,Released,Delivered
+INBSHIP11227,Released,Delivered,Released,Delivered
+INBSHIP11229,Released,Delivered,Released,Delivered
+INBSHIP11233,Released,Delivered,Released,Delivered
+INBSHIP11245,Released,Delivered,Released,Delivered
+INBSHIP11246,Released,Delivered,Released,Delivered
+INBSHIP11251,Released,Delivered,Released,Delivered
+INBSHIP11257,Released,Delivered,Released,Delivered
+INBSHIP11258,Released,Delivered,Released,Delivered
+INBSHIP11260,Released,Delivered,Released,Delivered
+INBSHIP11261,Released,Delivered,Released,Delivered
+INBSHIP11263,Released,Delivered,Released,Delivered
+INBSHIP11265,Released,Delivered,Released,Delivered
+INBSHIP11266,Released,Delivered,Released,Delivered
+INBSHIP11275,Released,Delivered,Released,Delivered
+INBSHIP11276,Released,Delivered,Released,Delivered
+INBSHIP11278,Released,Delivered,Released,Delivered
+INBSHIP11283,Released,Delivered,Released,Delivered
+INBSHIP11286,Released,Delivered,Released,Delivered
+INBSHIP11291,Released,Delivered,Released,Delivered
+INBSHIP11292,Released,Delivered,Released,Delivered
+INBSHIP11293,Released,Delivered,Released,Delivered
+INBSHIP11303,Released,Delivered,Released,Delivered
+INBSHIP11305,Released,Delivered,Released,Delivered
+INBSHIP11306,Released,Delivered,Released,Delivered
+INBSHIP11309,Released,Delivered,Released,Delivered
+INBSHIP11321,Released,Delivered,Released,Delivered
+INBSHIP11323,Released,Delivered,Released,Delivered
+INBSHIP11332,Released,Delivered,Released,Delivered
+INBSHIP11336,Released,Delivered,Released,Delivered
+INBSHIP11374,Released,Delivered,Released,Delivered
+INBSHIP11406,Released,Delivered,Released,Delivered
+INBSHIP11407,Released,Delivered,Released,Delivered
+INBSHIP11408,Released,Delivered,Released,Delivered
+INBSHIP11410,Released,Delivered,Released,Delivered
+INBSHIP11415,Released,Delivered,Released,Delivered
+INBSHIP11422,Released,Delivered,Released,Delivered
+INBSHIP11425,Released,Delivered,Released,Delivered
+INBSHIP11433,Released,Delivered,Released,Delivered
+INBSHIP11435,Released,Delivered,Released,Delivered
+INBSHIP11437,Released,Delivered,Released,Delivered
+INBSHIP11445,Released,Delivered,Released,Delivered
+INBSHIP11450,Released,Delivered,Released,Delivered
+INBSHIP11453,Released,Delivered,Released,Delivered
+INBSHIP11454,Released,Delivered,Released,Delivered
+INBSHIP11494,Released,Delivered,Released,Delivered
+INBSHIP11496,Released,Delivered,Released,Delivered
+INBSHIP11499,Released,Delivered,Released,Delivered
+INBSHIP11500,Released,Delivered,Released,Delivered
+INBSHIP11506,Released,Delivered,Released,Delivered
+INBSHIP11511,Released,Delivered,Released,Delivered
+INBSHIP11525,Released,Delivered,Released,Delivered
+INBSHIP11534,Released,Delivered,Released,Delivered
+INBSHIP11539,Released,Delivered,Released,Delivered
+INBSHIP11555,Released,Delivered,Released,Delivered
+INBSHIP11559,Released,Delivered,Released,Delivered
+INBSHIP11560,Released,Delivered,Released,Delivered
+INBSHIP11561,Released,Delivered,Released,Delivered
+INBSHIP11563,Released,Delivered,Released,Delivered
+INBSHIP11574,Released,Delivered,Released,Delivered
+INBSHIP11580,Released,Delivered,Released,Delivered
+INBSHIP11583,Released,Delivered,Released,Delivered
+INBSHIP11586,Released,Delivered,Released,Delivered
+INBSHIP11600,Released,Delivered,Released,Delivered
+INBSHIP11611,Released,Delivered,Released,Delivered
+INBSHIP11613,Released,Delivered,Released,Delivered
+INBSHIP11622,Released,Delivered,Released,Delivered
+INBSHIP11624,Released,Delivered,Released,Delivered
+INBSHIP11626,Released,Delivered,Released,Delivered
+INBSHIP11627,Released,Delivered,Released,Delivered
+INBSHIP11629,Released,Delivered,Released,Delivered
+INBSHIP11631,Released,Delivered,Released,Delivered
+INBSHIP11633,Released,Delivered,Released,Delivered
+INBSHIP11643,Released,Delivered,Released,Delivered
+INBSHIP11645,Released,Delivered,Released,Delivered
+INBSHIP11646,Released,Delivered,Released,Delivered
+INBSHIP11648,Released,Delivered,Released,Delivered
+INBSHIP11673,Released,Delivered,Released,Delivered
+INBSHIP11686,Released,Delivered,Released,Delivered
+INBSHIP11691,Released,Delivered,Released,Delivered
+INBSHIP11702,Released,Delivered,Released,Delivered
+INBSHIP11703,Released,Delivered,Released,Delivered
+INBSHIP11704,Released,Delivered,Released,Delivered
+INBSHIP11705,Released,Delivered,Released,Delivered
+INBSHIP11706,Released,Delivered,Released,Delivered
+INBSHIP11707,Released,Delivered,Released,Delivered
+INBSHIP11708,Released,Delivered,Released,Delivered
+INBSHIP11709,Released,Delivered,Released,Delivered
+INBSHIP11710,Released,Delivered,Released,Delivered
+INBSHIP11711,Released,Delivered,Released,Delivered
+INBSHIP11712,Released,Delivered,Released,Delivered
+INBSHIP11713,Released,Delivered,Released,Delivered
+INBSHIP11714,Released,Delivered,Released,Delivered
+INBSHIP11715,Released,Delivered,Released,Delivered
+INBSHIP11716,Released,Delivered,Released,Delivered
+INBSHIP11717,Released,Delivered,Released,Delivered
+INBSHIP11718,Released,Delivered,Released,Delivered
+INBSHIP11719,Released,Delivered,Released,Delivered
+INBSHIP11720,Released,Delivered,Released,Delivered
+INBSHIP11725,Released,Delivered,Released,Delivered
+INBSHIP11750,Released,Delivered,Released,Delivered
+INBSHIP11753,Released,Delivered,Released,Delivered
+INBSHIP11758,Released,Delivered,Released,Delivered
+INBSHIP11767,Released,Delivered,Released,Delivered
+INBSHIP11772,Released,Delivered,Released,Delivered
+INBSHIP11774,Released,Delivered,Released,Delivered
+INBSHIP11784,Released,Delivered,Released,Delivered
+INBSHIP11785,Released,Delivered,Released,Delivered
+INBSHIP11788,Released,Delivered,Released,Delivered
+INBSHIP11791,Released,Delivered,Released,Delivered
+INBSHIP11793,Released,Delivered,Released,Delivered
+INBSHIP11798,Released,Delivered,Released,Delivered
+INBSHIP11800,Released,Delivered,Released,Delivered
+INBSHIP11803,Released,Delivered,Released,Delivered
+INBSHIP11804,Released,Delivered,Released,Delivered
+INBSHIP11808,Released,Delivered,Released,Delivered
+INBSHIP11830,Released,Delivered,Released,Delivered
+INBSHIP11834,Released,API Issue,Released,API Issue
+INBSHIP11836,Released,Delivered,Released,Delivered
+INBSHIP11838,Released,Delivered,Released,Delivered
+INBSHIP11839,Released,Delivered,Released,Delivered
+INBSHIP11840,Released,Delivered,Released,Delivered
+INBSHIP11845,Released,Delivered,Released,Delivered
+INBSHIP11849,Released,Delivered,Released,Delivered
+INBSHIP11855,Released,Delivered,Released,Delivered
+INBSHIP11858,Released,Delivered,Released,Delivered
+INBSHIP11863,Released,Delivered,Released,Delivered
+INBSHIP11864,Released,Delivered,Released,Delivered
+INBSHIP11872,Released,Delivered,Released,Delivered
+INBSHIP11873,Released,Delivered,Released,Delivered
+INBSHIP11874,Released,Delivered,Released,Delivered
+INBSHIP11876,Released,Delivered,Released,Delivered
+INBSHIP11877,Released,Delivered,Released,Delivered
+INBSHIP11882,Released,Delivered,Released,Delivered
+INBSHIP11885,Released,Delivered,Released,Delivered
+INBSHIP11889,Released,Delivered,Released,Delivered
+INBSHIP11915,Released,Delivered,Released,Delivered
+INBSHIP11918,Released,Delivered,Released,Delivered
+INBSHIP11927,Released,Delivered,Released,Delivered
+INBSHIP11928,Released,Delivered,Released,Delivered
+INBSHIP11929,Released,Delivered,Released,Delivered
+INBSHIP11930,Released,Delivered,Released,Delivered
+INBSHIP11931,Released,Delivered,Released,Delivered
+INBSHIP11934,Released,Delivered,Released,Delivered
+INBSHIP11955,Released,Delivered,Released,Delivered
+INBSHIP11959,Released,Delivered,Released,Delivered
+INBSHIP11962,Released,Delivered,Released,Delivered
+INBSHIP11964,Released,Delivered,Released,Delivered
+INBSHIP11982,Released,Delivered,Released,Delivered
+INBSHIP11989,Released,Delivered,Released,Delivered
+INBSHIP11991,Released,Delivered,Released,Delivered
+INBSHIP11993,Released,Delivered,Released,Delivered
+INBSHIP11995,Released,Delivered,Released,Delivered
+INBSHIP11997,Released,Delivered,Released,Delivered
+INBSHIP12022,Released,Delivered,Released,Delivered
+INBSHIP12030,Released,Delivered,Released,Delivered
+INBSHIP12042,Released,Delivered,Released,Delivered
+INBSHIP12063,Released,Delivered,Released,Delivered
+INBSHIP12066,Released,Delivered,Released,Delivered
+INBSHIP12070,Released,Delivered,Released,Delivered
+INBSHIP12071,Released,Delivered,Released,Delivered
+INBSHIP12073,Released,Delivered,Released,Delivered
+INBSHIP12074,Released,Delivered,Released,Delivered
+INBSHIP12081,Released,Delivered,Released,Delivered
+INBSHIP12087,Released,Delivered,Released,Delivered
+INBSHIP12091,Released,Delivered,Released,Delivered
+INBSHIP12099,Released,Delivered,Released,Delivered
+INBSHIP12101,Released,Delivered,Released,Delivered
+INBSHIP12102,Released,Delivered,Released,Delivered
+INBSHIP12103,Released,Delivered,Released,Delivered
+INBSHIP12104,Released,Delivered,Released,Delivered
+INBSHIP12106,Released,Delivered,Released,Delivered
+INBSHIP12107,Released,Delivered,Released,Delivered
+INBSHIP12109,Released,Delivered,Released,Delivered
+INBSHIP12110,Released,Delivered,Released,Delivered
+INBSHIP12111,Released,Delivered,Released,Delivered
+INBSHIP12112,Released,Delivered,Released,Delivered
+INBSHIP12119,Released,Delivered,Released,Delivered
+INBSHIP12120,Released,Delivered,Released,Delivered
+INBSHIP12121,Released,Delivered,Released,Delivered
+INBSHIP12122,Released,Delivered,Released,Delivered
+INBSHIP12123,Released,Delivered,Released,Delivered
+INBSHIP12130,Released,Delivered,Released,Delivered
+INBSHIP12141,Released,Delivered,Released,Delivered
+INBSHIP12145,Released,Delivered,Released,Delivered
+INBSHIP12147,Released,Delivered,Released,Delivered
+INBSHIP12155,Released,Delivered,Released,Delivered
+INBSHIP12156,Released,Delivered,Released,Delivered
+INBSHIP12158,Released,Delivered,Released,Delivered
+INBSHIP12159,Released,Delivered,Released,Delivered
+INBSHIP12161,Released,Delivered,Released,Delivered
+INBSHIP12162,Released,Delivered,Released,Delivered
+INBSHIP12163,Released,Delivered,Released,Delivered
+INBSHIP12164,Released,Delivered,Released,Delivered
+INBSHIP12167,Released,Delivered,Released,Delivered
+INBSHIP12169,Released,Delivered,Released,Delivered
+INBSHIP12170,Released,Delivered,Released,Delivered
+INBSHIP12171,Released,Delivered,Released,Delivered
+INBSHIP12172,Released,Delivered,Released,Delivered
+INBSHIP12173,Released,Delivered,Released,Delivered
+INBSHIP12174,Released,Delivered,Released,Delivered
+INBSHIP12176,Released,Delivered,Released,Delivered
+INBSHIP12178,Released,Delivered,Released,Delivered
+INBSHIP12179,Released,Delivered,Released,Delivered
+INBSHIP12180,Released,Delivered,Released,Delivered
+INBSHIP12181,Released,Delivered,Released,Delivered
+INBSHIP12182,Released,Delivered,Released,Delivered
+INBSHIP12183,Released,Delivered,Released,Delivered
+INBSHIP12185,Released,Delivered,Released,Delivered
+INBSHIP12186,Released,Delivered,Released,Delivered
+INBSHIP12187,Released,Delivered,Released,Delivered
+INBSHIP12188,Released,Delivered,Released,Delivered
+INBSHIP12190,Released,Delivered,Released,Delivered
+INBSHIP12191,Released,Delivered,Released,Delivered
+INBSHIP12192,Released,Delivered,Released,Delivered
+INBSHIP12193,Released,Delivered,Released,Delivered
+INBSHIP12194,Released,Delivered,Released,Delivered
+INBSHIP12196,Released,Delivered,Released,Delivered
+INBSHIP12197,Released,Delivered,Released,Delivered
+INBSHIP12198,Released,Delivered,Released,Delivered
+INBSHIP12199,Released,Delivered,Released,Delivered
+INBSHIP12200,Released,Delivered,Released,Delivered
+INBSHIP12201,Released,Delivered,Released,Delivered
+INBSHIP12202,Released,Delivered,Released,Delivered
+INBSHIP12203,Released,Delivered,Released,Delivered
+INBSHIP12204,Released,Delivered,Released,Delivered
+INBSHIP12205,Released,Delivered,Released,Delivered
+INBSHIP12206,Released,Delivered,Released,Delivered
+INBSHIP12207,Released,Delivered,Released,Delivered
+INBSHIP12208,Released,Delivered,Released,Delivered
+INBSHIP12209,Released,Delivered,Released,Delivered
+INBSHIP12210,Released,Delivered,Released,Delivered
+INBSHIP12211,Released,Delivered,Released,Delivered
+INBSHIP12212,Released,Delivered,Released,Delivered
+INBSHIP12213,Released,Delivered,Released,Delivered
+INBSHIP12214,Released,Delivered,Released,Delivered
+INBSHIP12215,Released,Delivered,Released,Delivered
+INBSHIP12216,Released,Delivered,Released,Delivered
+INBSHIP12217,Released,Delivered,Released,Delivered
+INBSHIP12218,Released,Delivered,Released,Delivered
+INBSHIP12219,Released,Delivered,Released,Delivered
+INBSHIP12220,Released,Delivered,Released,Delivered
+INBSHIP12221,Released,Delivered,Released,Delivered
+INBSHIP12222,Released,Delivered,Released,Delivered
+INBSHIP12223,Released,Delivered,Released,Delivered
+INBSHIP12224,Released,Delivered,Released,Delivered
+INBSHIP12225,Released,Delivered,Released,Delivered
+INBSHIP12227,Released,Delivered,Released,Delivered
+INBSHIP12228,Released,Delivered,Released,Delivered
+INBSHIP12229,Released,Delivered,Released,Delivered
+INBSHIP12230,Released,Delivered,Released,Delivered
+INBSHIP12231,Released,Delivered,Released,Delivered
+INBSHIP12232,Released,Delivered,Released,Delivered
+INBSHIP12233,Released,Delivered,Released,Delivered
+INBSHIP12234,Released,Delivered,Released,Delivered
+INBSHIP12235,Released,Delivered,Released,Delivered
+INBSHIP12236,Released,Delivered,Released,Delivered
+INBSHIP12237,Released,Delivered,Released,Delivered
+INBSHIP12238,Released,Delivered,Released,Delivered
+INBSHIP12239,Released,Delivered,Released,Delivered
+INBSHIP12240,Released,Delivered,Released,Delivered
+INBSHIP12241,Released,Delivered,Released,Delivered
+INBSHIP12244,Released,Delivered,Released,Delivered
+INBSHIP12245,Released,Delivered,Released,Delivered
+INBSHIP12246,Released,Delivered,Released,Delivered
+INBSHIP12247,Released,Delivered,Released,Delivered
+INBSHIP12248,Released,Delivered,Released,Delivered
+INBSHIP12249,Released,Delivered,Released,Delivered
+INBSHIP12250,Released,Delivered,Released,Delivered
+INBSHIP12251,Released,Delivered,Released,Delivered
+INBSHIP12252,Released,Delivered,Released,Delivered
+INBSHIP12253,Released,Delivered,Released,Delivered
+INBSHIP12254,Released,Delivered,Released,Delivered
+INBSHIP12255,Released,Delivered,Released,Delivered
+INBSHIP12256,Released,Delivered,Released,Delivered
+INBSHIP12257,Released,Delivered,Released,Delivered
+INBSHIP12258,Released,Delivered,Released,Delivered
+INBSHIP12259,Released,Delivered,Released,Delivered
+INBSHIP12260,Released,Delivered,Released,Delivered
+INBSHIP12261,Released,Delivered,Released,Delivered
+INBSHIP12262,Released,Delivered,Released,Delivered
+INBSHIP12263,Released,Delivered,Released,Delivered
+INBSHIP12264,Released,Delivered,Released,Delivered
+INBSHIP12265,Released,Delivered,Released,Delivered
+INBSHIP12266,Released,Delivered,Released,Delivered
+INBSHIP12267,Released,Delivered,Released,Delivered
+INBSHIP12269,Released,Delivered,Released,Delivered
+INBSHIP12270,Released,Delivered,Released,Delivered
+INBSHIP12272,Released,Delivered,Released,Delivered
+INBSHIP12273,Released,Delivered,Released,Delivered
+INBSHIP12274,Released,Delivered,Released,Delivered
+INBSHIP12275,Released,Delivered,Released,Delivered
+INBSHIP12276,Released,Delivered,Released,Delivered
+INBSHIP12277,Released,Delivered,Released,Delivered
+INBSHIP12279,Released,Delivered,Released,Delivered
+INBSHIP12280,Released,Delivered,Released,Delivered
+INBSHIP12281,Released,Delivered,Released,Delivered
+INBSHIP12282,Released,Delivered,Released,Delivered
+INBSHIP12283,Released,Delivered,Released,Delivered
+INBSHIP12284,Released,Delivered,Released,Delivered
+INBSHIP12285,Released,Delivered,Released,Delivered
+INBSHIP12286,Released,Delivered,Released,Delivered
+INBSHIP12287,Released,Delivered,Released,Delivered
+INBSHIP12288,Released,Delivered,Released,Delivered
+INBSHIP12289,Released,Delivered,Released,Delivered
+INBSHIP12290,Released,Delivered,Released,Delivered
+INBSHIP12291,Released,Delivered,Released,Delivered
+INBSHIP12293,Released,Delivered,Released,Delivered
+INBSHIP12294,Released,Delivered,Released,Delivered
+INBSHIP12295,Released,Delivered,Released,Delivered
+INBSHIP12297,Released,Delivered,Released,Delivered
+INBSHIP12298,Released,Delivered,Released,Delivered
+INBSHIP12299,Released,Delivered,Released,Delivered
+INBSHIP12300,Released,Delivered,Released,Delivered
+INBSHIP12301,Released,Delivered,Released,Delivered
+INBSHIP12302,Released,Delivered,Released,Delivered
+INBSHIP12303,Released,Delivered,Released,Delivered
+INBSHIP12304,Released,Delivered,Released,Delivered
+INBSHIP12305,Released,Delivered,Released,Delivered
+INBSHIP12306,Released,Delivered,Released,Delivered
+INBSHIP12307,Released,Delivered,Released,Delivered
+INBSHIP12308,Released,Delivered,Released,Delivered
+INBSHIP12309,Released,Delivered,Released,Delivered
+INBSHIP12310,Released,Delivered,Released,Delivered
+INBSHIP12311,Released,Delivered,Released,Delivered
+INBSHIP12313,Released,Delivered,Released,Delivered
+INBSHIP12315,Released,Delivered,Released,Delivered
+INBSHIP12316,Released,Delivered,Released,Delivered
+INBSHIP12317,Released,Delivered,Released,Delivered
+INBSHIP12319,Released,Delivered,Released,Delivered
+INBSHIP12320,Released,Delivered,Released,Delivered
+INBSHIP12321,Released,Delivered,Released,Delivered
+INBSHIP12324,Released,Delivered,Released,Delivered
+INBSHIP12325,Released,Delivered,Released,Delivered
+INBSHIP12326,Released,Delivered,Released,Delivered
+INBSHIP12328,Released,Delivered,Released,Delivered
+INBSHIP12329,Released,Delivered,Released,Delivered
+INBSHIP12330,Released,Delivered,Released,Delivered
+INBSHIP12331,Released,Delivered,Released,Delivered
+INBSHIP12332,Released,Delivered,Released,Delivered
+INBSHIP12333,Released,Delivered,Released,Delivered
+INBSHIP12334,Released,Delivered,Released,Delivered
+INBSHIP12337,Released,Delivered,Released,Delivered
+INBSHIP12338,Released,Delivered,Released,Delivered
+INBSHIP12339,Released,Delivered,Released,Delivered
+INBSHIP12340,Released,Delivered,Released,Delivered
+INBSHIP12341,Released,Delivered,Released,Delivered
+INBSHIP12342,Released,Delivered,Released,Delivered
+INBSHIP12343,Released,Delivered,Released,Delivered
+INBSHIP12344,Released,Delivered,Released,Delivered
+INBSHIP12345,Released,Delivered,Released,Delivered
+INBSHIP12346,Released,Delivered,Released,Delivered
+INBSHIP12348,Released,Delivered,Released,Delivered
+INBSHIP12349,Released,Delivered,Released,Delivered
+INBSHIP12350,Released,Delivered,Released,Delivered
+INBSHIP12351,Released,Delivered,Released,Delivered
+INBSHIP12352,Released,Delivered,Released,Delivered
+INBSHIP12354,Released,Delivered,Released,Delivered
+INBSHIP12355,Released,Delivered,Released,Delivered
+INBSHIP12356,Released,Delivered,Released,Delivered
+INBSHIP12357,Released,Delivered,Released,Delivered
+INBSHIP12358,Released,Delivered,Released,Delivered
+INBSHIP12359,Released,Delivered,Released,Delivered
+INBSHIP12360,Released,Delivered,Released,Delivered
+INBSHIP12361,Released,Delivered,Released,Delivered
+INBSHIP12362,Released,Delivered,Released,Delivered
+INBSHIP12363,Released,Delivered,Released,Delivered
+INBSHIP12364,Released,Delivered,Released,Delivered
+INBSHIP12365,Released,Delivered,Released,Delivered
+INBSHIP12366,Released,Delivered,Released,Delivered
+INBSHIP12367,Released,Delivered,Released,Delivered
+INBSHIP12368,Released,Delivered,Released,Delivered
+INBSHIP12369,Released,Delivered,Released,Delivered
+INBSHIP12370,Released,Delivered,Released,Delivered
+INBSHIP12373,Released,Delivered,Released,Delivered
+INBSHIP12374,Released,Delivered,Released,Delivered
+INBSHIP12375,Released,Delivered,Released,Delivered
+INBSHIP12377,Released,Delivered,Released,Delivered
+INBSHIP12378,Released,Delivered,Released,Delivered
+INBSHIP12379,Released,Delivered,Released,Delivered
+INBSHIP12380,Released,Delivered,Released,Delivered
+INBSHIP12381,Released,Delivered,Released,Delivered
+INBSHIP12382,Released,Delivered,Released,Delivered
+INBSHIP12383,Released,Delivered,Released,Delivered
+INBSHIP12384,Released,Delivered,Released,Delivered
+INBSHIP12385,Released,Delivered,Released,Delivered
+INBSHIP12386,Released,Delivered,Released,Delivered
+INBSHIP12387,Released,Delivered,Released,Delivered
+INBSHIP12388,Released,Delivered,Released,Delivered
+INBSHIP12389,Released,Delivered,Released,Delivered
+INBSHIP12390,Released,Delivered,Released,Delivered
+INBSHIP12391,Released,Delivered,Released,Delivered
+INBSHIP12392,Released,Delivered,Released,Delivered
+INBSHIP12394,Released,Delivered,Released,Delivered
+INBSHIP12395,Released,Delivered,Released,Delivered
+INBSHIP12396,Released,Delivered,Released,Delivered
+INBSHIP12397,Released,Delivered,Released,Delivered
+INBSHIP12398,Released,Delivered,Released,Delivered
+INBSHIP12399,Released,Delivered,Released,Delivered
+INBSHIP12400,Released,Delivered,Released,Delivered
+INBSHIP12401,Released,Delivered,Released,Delivered
+INBSHIP12402,Released,Delivered,Released,Delivered
+INBSHIP12403,Released,Delivered,Released,Delivered
+INBSHIP12404,Released,Delivered,Released,Delivered
+INBSHIP12405,Released,Delivered,Released,Delivered
+INBSHIP12406,Released,Delivered,Released,Delivered
+INBSHIP12407,Released,Delivered,Released,Delivered
+INBSHIP12408,Released,Delivered,Released,Delivered
+INBSHIP12409,Released,Delivered,Released,Delivered
+INBSHIP12410,Released,Delivered,Released,Delivered
+INBSHIP12411,Released,Delivered,Released,Delivered
+INBSHIP12412,Released,Delivered,Released,Delivered
+INBSHIP12413,Released,Delivered,Released,Delivered
+INBSHIP12414,Released,Delivered,Released,Delivered
+INBSHIP12415,Released,Delivered,Released,Delivered
+INBSHIP12416,Released,Delivered,Released,Delivered
+INBSHIP12417,Released,Delivered,Released,Delivered
+INBSHIP12418,Released,Delivered,Released,Delivered
+INBSHIP12419,Released,Delivered,Released,Delivered
+INBSHIP12420,Released,Delivered,Released,Delivered
+INBSHIP12421,Released,Delivered,Released,Delivered
+INBSHIP12422,Released,Delivered,Released,Delivered
+INBSHIP12423,Released,Delivered,Released,Delivered
+INBSHIP12424,Released,Delivered,Released,Delivered
+INBSHIP12425,Released,Delivered,Released,Delivered
+INBSHIP12426,Released,Delivered,Released,Delivered
+INBSHIP12427,Released,Delivered,Released,Delivered
+INBSHIP12428,Released,Delivered,Released,Delivered
+INBSHIP12429,Released,Delivered,Released,Delivered
+INBSHIP12430,Released,Delivered,Released,Delivered
+INBSHIP12431,Released,Delivered,Released,Delivered
+INBSHIP12432,Released,Delivered,Released,Delivered
+INBSHIP12433,Released,Delivered,Released,Delivered
+INBSHIP12434,Released,Delivered,Released,Delivered
+INBSHIP12435,Released,Delivered,Released,Delivered
+INBSHIP12436,Released,Delivered,Released,Delivered
+INBSHIP12437,Released,Delivered,Released,Delivered
+INBSHIP12438,Released,Delivered,Released,Delivered
+INBSHIP12439,Released,Delivered,Released,Delivered
+INBSHIP12440,Released,Delivered,Released,Delivered
+INBSHIP12441,Released,Delivered,Released,Delivered
+INBSHIP12442,Released,Delivered,Released,Delivered
+INBSHIP12443,Released,Delivered,Released,Delivered
+INBSHIP12444,Released,Delivered,Released,Delivered
+INBSHIP12445,Released,Delivered,Released,Delivered
+INBSHIP12446,Released,Delivered,Released,Delivered
+INBSHIP12447,Released,Delivered,Released,Delivered
+INBSHIP12448,Released,Delivered,Released,Delivered
+INBSHIP12449,Released,Delivered,Released,Delivered
+INBSHIP12450,Released,Delivered,Released,Delivered
+INBSHIP12451,Released,Delivered,Released,Delivered
+INBSHIP12452,Released,Delivered,Released,Delivered
+INBSHIP12453,Released,Delivered,Released,Delivered
+INBSHIP12454,Released,Delivered,Released,Delivered
+INBSHIP12455,Released,Delivered,Released,Delivered
+INBSHIP12456,Released,Delivered,Released,Delivered
+INBSHIP12457,Released,Delivered,Released,Delivered
+INBSHIP12458,Released,Delivered,Released,Delivered
+INBSHIP12459,Released,Delivered,Released,Delivered
+INBSHIP12460,Released,Delivered,Released,Delivered
+INBSHIP12461,Released,Delivered,Released,Delivered
+INBSHIP12462,Released,Delivered,Released,Delivered
+INBSHIP12463,Released,Delivered,Released,Delivered
+INBSHIP12464,Released,Delivered,Released,Delivered
+INBSHIP12465,Released,Delivered,Released,Delivered
+INBSHIP12466,Released,Delivered,Released,Delivered
+INBSHIP12467,Released,Delivered,Released,Delivered
+INBSHIP12468,Released,Delivered,Released,Delivered
+INBSHIP12469,Released,Delivered,Released,Delivered
+INBSHIP12470,Released,Delivered,Released,Delivered
+INBSHIP12471,Released,Delivered,Released,Delivered
+INBSHIP12472,Released,Delivered,Released,Delivered
+INBSHIP12473,Released,Delivered,Released,Delivered
+INBSHIP12474,Released,Delivered,Released,Delivered
+INBSHIP12475,Released,Delivered,Released,Delivered
+INBSHIP12476,Released,Delivered,Released,Delivered
+INBSHIP12477,Released,Delivered,Released,Delivered
+INBSHIP12478,Released,Delivered,Released,Delivered
+INBSHIP12479,Released,Delivered,Released,Delivered
+INBSHIP12480,Released,Delivered,Released,Delivered
+INBSHIP12481,Released,Delivered,Released,Delivered
+INBSHIP12482,Released,Delivered,Released,Delivered
+INBSHIP12483,Released,Delivered,Released,Delivered
+INBSHIP12484,Released,Delivered,Released,Delivered
+INBSHIP12485,Released,Delivered,Released,Delivered
+INBSHIP12486,Released,Delivered,Released,Delivered
+INBSHIP12487,Released,Delivered,Released,Delivered
+INBSHIP12488,Released,Delivered,Released,Delivered
+INBSHIP12489,Released,Delivered,Released,Delivered
+INBSHIP12490,Released,Delivered,Released,Delivered
+INBSHIP12491,Released,Delivered,Released,Delivered
+INBSHIP12492,Released,Delivered,Released,Delivered
+INBSHIP12493,Released,Delivered,Released,Delivered
+INBSHIP12494,Released,Delivered,Released,Delivered
+INBSHIP12495,Released,Delivered,Released,Delivered
+INBSHIP12496,Released,Delivered,Released,Delivered
+INBSHIP12497,Released,Delivered,Released,Delivered
+INBSHIP12498,Released,Delivered,Released,Delivered
+INBSHIP12499,Released,Delivered,Released,Delivered
+INBSHIP12500,Released,Delivered,Released,Delivered
+INBSHIP12502,Released,Delivered,Released,Delivered
+INBSHIP12503,Released,Delivered,Released,Delivered
+INBSHIP12504,Released,Delivered,Released,Delivered
+INBSHIP12505,Released,Delivered,Released,Delivered
+INBSHIP12506,Released,Delivered,Released,Delivered
+INBSHIP12509,Released,Delivered,Released,Delivered
+INBSHIP12510,Released,Delivered,Released,Delivered
+INBSHIP12512,Released,Delivered,Released,Delivered
+INBSHIP12513,Released,Delivered,Released,Delivered
+INBSHIP12515,Released,Delivered,Released,Delivered
+INBSHIP12516,Released,Delivered,Released,Delivered
+INBSHIP12517,Released,Delivered,Released,Delivered
+INBSHIP12518,Released,Delivered,Released,Delivered
+INBSHIP12520,Released,Delivered,Released,Delivered
+INBSHIP12521,Released,Delivered,Released,Delivered
+INBSHIP12522,Released,Delivered,Released,Delivered
+INBSHIP12523,Released,Delivered,Released,Delivered
+INBSHIP12524,Released,Delivered,Released,Delivered
+INBSHIP12525,Released,Delivered,Released,Delivered
+INBSHIP12529,Released,Delivered,Released,Delivered
+INBSHIP12531,Released,Delivered,Released,Delivered
+INBSHIP12539,Released,Delivered,Released,Delivered
+INBSHIP12540,Released,Delivered,Released,Delivered
+INBSHIP12541,Released,Delivered,Released,Delivered
+INBSHIP12543,Released,Delivered,Released,Delivered
+INBSHIP12546,Released,Delivered,Released,Delivered
+INBSHIP12547,Released,Delivered,Released,Delivered
+INBSHIP12548,Released,Delivered,Released,Delivered
+INBSHIP12549,Released,Delivered,Released,Delivered
+INBSHIP12550,Released,Delivered,Released,Delivered
+INBSHIP12551,Released,Delivered,Released,Delivered
+INBSHIP12552,Released,Delivered,Released,Delivered
+INBSHIP12553,Released,Delivered,Released,Delivered
+INBSHIP12554,Released,Delivered,Released,Delivered
+INBSHIP12555,Released,Delivered,Released,Delivered
+INBSHIP12556,Released,Delivered,Released,Delivered
+INBSHIP12557,Released,Delivered,Released,Delivered
+INBSHIP12558,Released,Delivered,Released,Delivered
+INBSHIP12559,Released,Delivered,Released,Delivered
+INBSHIP12560,Released,Delivered,Released,Delivered
+INBSHIP12561,Released,Delivered,Released,Delivered
+INBSHIP12562,Released,Delivered,Released,Delivered
+INBSHIP12563,Released,Delivered,Released,Delivered
+INBSHIP12564,Released,Delivered,Released,Delivered
+INBSHIP12565,Released,Delivered,Released,Delivered
+INBSHIP12566,Released,Delivered,Released,Delivered
+INBSHIP12567,Released,Delivered,Released,Delivered
+INBSHIP12568,Released,Delivered,Released,Delivered
+INBSHIP12569,Released,Delivered,Released,Delivered
+INBSHIP12570,Released,Delivered,Released,Delivered
+INBSHIP12572,Released,Delivered,Released,Delivered
+INBSHIP12573,Released,Delivered,Released,Delivered
+INBSHIP12574,Released,Delivered,Released,Delivered
+INBSHIP12576,Released,Delivered,Released,Delivered
+INBSHIP12577,Released,Delivered,Released,Delivered
+INBSHIP12578,Released,Delivered,Released,Delivered
+INBSHIP12579,Released,Delivered,Released,Delivered
+INBSHIP12580,Released,Delivered,Released,Delivered
+INBSHIP12581,Released,Delivered,Released,Delivered
+INBSHIP12582,Released,Delivered,Released,Delivered
+INBSHIP12583,Released,Delivered,Released,Delivered
+INBSHIP12584,Released,Delivered,Released,Delivered
+INBSHIP12585,Released,Delivered,Released,Delivered
+INBSHIP12586,Released,Delivered,Released,Delivered
+INBSHIP12587,Released,Delivered,Released,Delivered
+INBSHIP12588,Released,Delivered,Released,Delivered
+INBSHIP12589,Released,Delivered,Released,Delivered
+INBSHIP12590,Released,Delivered,Released,Delivered
+INBSHIP12591,Released,Delivered,Released,Delivered
+INBSHIP12592,Released,Delivered,Released,Delivered
+INBSHIP12593,Released,Delivered,Released,Delivered
+INBSHIP12594,Released,Delivered,Released,Delivered
+INBSHIP12595,Released,Delivered,Released,Delivered
+INBSHIP12597,Released,Delivered,Released,Delivered
+INBSHIP12598,Released,Delivered,Released,Delivered
+INBSHIP12599,Released,Delivered,Released,Delivered
+INBSHIP12600,Released,Delivered,Released,Delivered
+INBSHIP12601,Released,Delivered,Released,Delivered
+INBSHIP12602,Released,Delivered,Released,Delivered
+INBSHIP12603,Released,Delivered,Released,Delivered
+INBSHIP12604,Released,Delivered,Released,Delivered
+INBSHIP12605,Released,Delivered,Released,Delivered
+INBSHIP12606,Released,Delivered,Released,Delivered
+INBSHIP12607,Released,Delivered,Released,Delivered
+INBSHIP12609,Released,Delivered,Released,Delivered
+INBSHIP12610,Released,Delivered,Released,Delivered
+INBSHIP12611,Released,Delivered,Released,Delivered
+INBSHIP12612,Released,Delivered,Released,Delivered
+INBSHIP12613,Released,Delivered,Released,Delivered
+INBSHIP12614,Released,Delivered,Released,Delivered
+INBSHIP12615,Released,Delivered,Released,Delivered
+INBSHIP12616,Released,Delivered,Released,Delivered
+INBSHIP12617,Released,Delivered,Released,Delivered
+INBSHIP12618,Released,Delivered,Released,Delivered
+INBSHIP12619,Released,Delivered,Released,Delivered
+INBSHIP12620,Released,Delivered,Released,Delivered
+INBSHIP12621,Released,Delivered,Released,Delivered
+INBSHIP12622,Released,Delivered,Released,Delivered
+INBSHIP12624,Released,Delivered,Released,Delivered
+INBSHIP12626,Released,Delivered,Released,Delivered
+INBSHIP12627,Released,Delivered,Released,Delivered
+INBSHIP12628,Released,Delivered,Released,Delivered
+INBSHIP12629,Released,Delivered,Released,Delivered
+INBSHIP12630,Released,Delivered,Released,Delivered
+INBSHIP12631,Released,Delivered,Released,Delivered
+INBSHIP12632,Released,Delivered,Released,Delivered
+INBSHIP12633,Released,Delivered,Released,Delivered
+INBSHIP12634,Released,Delivered,Released,Delivered
+INBSHIP12635,Released,Delivered,Released,Delivered
+INBSHIP12636,Released,Delivered,Released,Delivered
+INBSHIP12637,Released,Delivered,Released,Delivered
+INBSHIP12638,Released,Delivered,Released,Delivered
+INBSHIP12639,Released,Cancelled,Released,Cancelled
+INBSHIP12640,Released,Delivered,Released,Delivered
+INBSHIP12641,Released,Delivered,Released,Delivered
+INBSHIP12642,Released,Delivered,Released,Delivered
+INBSHIP12643,Released,Delivered,Released,Delivered
+INBSHIP12644,Released,Delivered,Released,Delivered
+INBSHIP12645,Released,Delivered,Released,Delivered
+INBSHIP12646,Released,Delivered,Released,Delivered
+INBSHIP12647,Released,Delivered,Released,Delivered
+INBSHIP12648,Released,Delivered,Released,Delivered
+INBSHIP12649,Released,Delivered,Released,Delivered
+INBSHIP12650,Released,Delivered,Released,Delivered
+INBSHIP12651,Released,Delivered,Released,Delivered
+INBSHIP12653,Released,Delivered,Released,Delivered
+INBSHIP12654,Released,Delivered,Released,Delivered
+INBSHIP12655,Released,Delivered,Released,Delivered
+INBSHIP12656,Released,Delivered,Released,Delivered
+INBSHIP12657,Released,Delivered,Released,Delivered
+INBSHIP12658,Released,Delivered,Released,Delivered
+INBSHIP12661,Released,Delivered,Released,Delivered
+INBSHIP12662,Released,Delivered,Released,Delivered
+INBSHIP12663,Released,Delivered,Released,Delivered
+INBSHIP12664,Released,Delivered,Released,Delivered
+INBSHIP12665,Released,Delivered,Released,Delivered
+INBSHIP12666,Released,Delivered,Released,Delivered
+INBSHIP12667,Released,Delivered,Released,Delivered
+INBSHIP12668,Released,Delivered,Released,Delivered
+INBSHIP12669,Released,Delivered,Released,Delivered
+INBSHIP12670,Released,Delivered,Released,Delivered
+INBSHIP12671,Released,Delivered,Released,Delivered
+INBSHIP12672,Released,Delivered,Released,Delivered
+INBSHIP12673,Released,Delivered,Released,Delivered
+INBSHIP12674,Released,Delivered,Released,Delivered
+INBSHIP12677,Released,Delivered,Released,Delivered
+INBSHIP12678,Released,Delivered,Released,Delivered
+INBSHIP12679,Released,Delivered,Released,Delivered
+INBSHIP12680,Released,Delivered,Released,Delivered
+INBSHIP12681,Released,Delivered,Released,Delivered
+INBSHIP12682,Released,Delivered,Released,Delivered
+INBSHIP12683,Released,Delivered,Released,Delivered
+INBSHIP12684,Released,Delivered,Released,Delivered
+INBSHIP12685,Released,Delivered,Released,Delivered
+INBSHIP12686,Released,Delivered,Released,Delivered
+INBSHIP12689,Released,Delivered,Released,Delivered
+INBSHIP12690,Released,Delivered,Released,Delivered
+INBSHIP12691,Released,Delivered,Released,Delivered
+INBSHIP12692,Released,Delivered,Released,Delivered
+INBSHIP12693,Released,Delivered,Released,Delivered
+INBSHIP12694,Released,Delivered,Released,Delivered
+INBSHIP12695,Released,Delivered,Released,Delivered
+INBSHIP12696,Released,Delivered,Released,Delivered
+INBSHIP12697,Released,Delivered,Released,Delivered
+INBSHIP12698,Released,Delivered,Released,Delivered
+INBSHIP12699,Released,Delivered,Released,Delivered
+INBSHIP12701,Released,Delivered,Released,Delivered
+INBSHIP12702,Released,Delivered,Released,Delivered
+INBSHIP12703,Released,Delivered,Released,Delivered
+INBSHIP12704,Released,Delivered,Released,Delivered
+INBSHIP12705,Released,Delivered,Released,Delivered
+INBSHIP12706,Released,Delivered,Released,Delivered
+INBSHIP12708,Released,Delivered,Released,Delivered
+INBSHIP12709,Released,Delivered,Released,Delivered
+INBSHIP12710,Released,Delivered,Released,Delivered
+INBSHIP12711,Released,Delivered,Released,Delivered
+INBSHIP12712,Released,Delivered,Released,Delivered
+INBSHIP12714,Released,Delivered,Released,Delivered
+INBSHIP12715,Released,Delivered,Released,Delivered
+INBSHIP12716,Released,Delivered,Released,Delivered
+INBSHIP12717,Released,Delivered,Released,Delivered
+INBSHIP12718,Released,Delivered,Released,Delivered
+INBSHIP12719,Released,Delivered,Released,Delivered
+INBSHIP12720,Released,Delivered,Released,Delivered
+INBSHIP12721,Released,Delivered,Released,Delivered
+INBSHIP12722,Released,Delivered,Released,Delivered
+INBSHIP12724,Released,Delivered,Released,Delivered
+INBSHIP12725,Released,Delivered,Released,Delivered
+INBSHIP12726,Released,Delivered,Released,Delivered
+INBSHIP12727,Released,Delivered,Released,Delivered
+INBSHIP12728,Released,Delivered,Released,Delivered
+INBSHIP12729,Released,Delivered,Released,Delivered
+INBSHIP12730,Released,Delivered,Released,Delivered
+INBSHIP12731,Released,Delivered,Released,Delivered
+INBSHIP12732,Released,Delivered,Released,Delivered
+INBSHIP12736,Released,Delivered,Released,Delivered
+INBSHIP12737,Released,Delivered,Released,Delivered
+INBSHIP12738,Released,Delivered,Released,Delivered
+INBSHIP12739,Released,Delivered,Released,Delivered
+INBSHIP12740,Released,Delivered,Released,Delivered
+INBSHIP12741,Released,Delivered,Released,Delivered
+INBSHIP12742,Released,Delivered,Released,Delivered
+INBSHIP12743,Released,Delivered,Released,Delivered
+INBSHIP12745,Released,Delivered,Released,Delivered
+INBSHIP12746,Released,Delivered,Released,Delivered
+INBSHIP12747,Released,Delivered,Released,Delivered
+INBSHIP12748,Released,Delivered,Released,Delivered
+INBSHIP12749,Released,Delivered,Released,Delivered
+INBSHIP12750,Released,Delivered,Released,Delivered
+INBSHIP12751,Released,Delivered,Released,Delivered
+INBSHIP12752,Released,Delivered,Released,Delivered
+INBSHIP12753,Released,Delivered,Released,Delivered
+INBSHIP12754,Released,Delivered,Released,Delivered
+INBSHIP12755,Released,Delivered,Released,Delivered
+INBSHIP12756,Released,Delivered,Released,Delivered
+INBSHIP12760,Released,Delivered,Released,Delivered
+INBSHIP12762,Released,Delivered,Released,Delivered
+INBSHIP12764,Released,Delivered,Released,Delivered
+INBSHIP12766,Released,Delivered,Released,Delivered
+INBSHIP12767,Released,Delivered,Released,Delivered
+INBSHIP12768,Released,Delivered,Released,Delivered
+INBSHIP12769,Released,Delivered,Released,Delivered
+INBSHIP12770,Released,Delivered,Released,Delivered
+INBSHIP12771,Released,Delivered,Released,Delivered
+INBSHIP12772,Released,Delivered,Released,Delivered
+INBSHIP12773,Released,Delivered,Released,Delivered
+INBSHIP12774,Released,Delivered,Released,Delivered
+INBSHIP12775,Released,Delivered,Released,Delivered
+INBSHIP12776,Released,Delivered,Released,Delivered
+INBSHIP12777,Released,Delivered,Released,Delivered
+INBSHIP12778,Released,Delivered,Released,Delivered
+INBSHIP12779,Released,Delivered,Released,Delivered
+INBSHIP12780,Released,Delivered,Released,Delivered
+INBSHIP12781,Released,Delivered,Released,Delivered
+INBSHIP12782,Released,Delivered,Released,Delivered
+INBSHIP12783,Released,Delivered,Released,Delivered
+INBSHIP12785,Released,Delivered,Released,Delivered
+INBSHIP12786,Released,Delivered,Released,Delivered
+INBSHIP12787,Released,Delivered,Released,Delivered
+INBSHIP12788,Released,Delivered,Released,Delivered
+INBSHIP12789,Released,Delivered,Released,Delivered
+INBSHIP12790,Released,Delivered,Released,Delivered
+INBSHIP12791,Released,Delivered,Released,Delivered
+INBSHIP12794,Released,Delivered,Released,Delivered
+INBSHIP12795,Released,Delivered,Released,Delivered
+INBSHIP12796,Released,Delivered,Released,Delivered
+INBSHIP12798,Released,Delivered,Released,Delivered
+INBSHIP12799,Released,Delivered,Released,Delivered
+INBSHIP12809,Released,Delivered,Released,Delivered
+INBSHIP12814,Released,Delivered,Released,Delivered
+INBSHIP12816,Released,Delivered,Released,Delivered
+INBSHIP12817,Released,Delivered,Released,Delivered
+INBSHIP12818,Released,Delivered,Released,Delivered
+INBSHIP12819,Released,Delivered,Released,Delivered
+INBSHIP12820,Released,Delivered,Released,Delivered
+INBSHIP12821,Released,Delivered,Released,Delivered
+INBSHIP12822,Released,Delivered,Released,Delivered
+INBSHIP12823,Released,Delivered,Released,Delivered
+INBSHIP12824,Released,Delivered,Released,Delivered
+INBSHIP12825,Released,Delivered,Released,Delivered
+INBSHIP12826,Released,Delivered,Released,Delivered
+INBSHIP12828,Released,Delivered,Released,Delivered
+INBSHIP12829,Released,Delivered,Released,Delivered
+INBSHIP12830,Released,Delivered,Released,Delivered
+INBSHIP12831,Released,Delivered,Released,Delivered
+INBSHIP12832,Released,Delivered,Released,Delivered
+INBSHIP12834,Released,Delivered,Released,Delivered
+INBSHIP12835,Released,Delivered,Released,Delivered
+INBSHIP12836,Released,Delivered,Released,Delivered
+INBSHIP12837,Released,Shipment will go under distruction,Released,Shipment will go under distruction
+INBSHIP12838,Released,Delivered,Released,Delivered
+INBSHIP12839,Released,Delivered,Released,Delivered
+INBSHIP12840,Released,Delivered,Released,Delivered
+INBSHIP12841,Released,Delivered,Released,Delivered
+INBSHIP12842,Released,Delivered,Released,Delivered
+INBSHIP12843,Released,Delivered,Released,Delivered
+INBSHIP12845,Released,Delivered,Released,Delivered
+INBSHIP12847,Released,Delivered,Released,Delivered
+INBSHIP12848,Released,Delivered,Released,Delivered
+INBSHIP12849,Released,Delivered,Released,Delivered
+INBSHIP12850,Released,Delivered,Released,Delivered
+INBSHIP12851,Released,Delivered,Released,Delivered
+INBSHIP12852,Released,Delivered,Released,Delivered
+INBSHIP12853,Released,In Transit,Released,In Transit
+INBSHIP12854,Released,Delivered,Released,Delivered
+INBSHIP12855,Released,Delivered,Released,Delivered
+INBSHIP12856,Released,Delivered,Released,Delivered
+INBSHIP12857,Released,Delivered,Released,Delivered
+INBSHIP12858,Released,Delivered,Released,Delivered
+INBSHIP12859,Released,Delivered,Released,Delivered
+INBSHIP12860,Released,Delivered,Released,Delivered
+INBSHIP12861,Released,Delivered,Released,Delivered
+INBSHIP12862,Released,Delivered,Released,Delivered
+INBSHIP12863,Released,Delivered,Released,Delivered
+INBSHIP12864,Released,Delivered,Released,Delivered
+INBSHIP12865,Released,Delivered,Released,Delivered
+INBSHIP12866,Released,Delivered,Released,Delivered
+INBSHIP12867,Released,Delivered,Released,Delivered
+INBSHIP12868,Released,Delivered,Released,Delivered
+INBSHIP12869,Released,Delivered,Released,Delivered
+INBSHIP12870,Released,Delivered,Released,Delivered
+INBSHIP12871,Released,Delivered,Released,Delivered
+INBSHIP12872,Released,Delivered,Released,Delivered
+INBSHIP12873,Released,Delivered,Released,Delivered
+INBSHIP12874,Released,Delivered,Released,Delivered
+INBSHIP12875,Released,Delivered,Released,Delivered
+INBSHIP12877,Released,Delivered,Released,Delivered
+INBSHIP12878,Released,Delivered,Released,Delivered
+INBSHIP12879,Released,Delivered,Released,Delivered
+INBSHIP12880,Released,Delivered,Released,Delivered
+INBSHIP12881,Released,Delivered,Released,Delivered
+INBSHIP12882,Released,Delivered,Released,Delivered
+INBSHIP12883,Released,Delivered,Released,Delivered
+INBSHIP12884,Released,Delivered,Released,Delivered
+INBSHIP12885,Released,Delivered,Released,Delivered
+INBSHIP12886,Released,Delivered,Released,Delivered
+INBSHIP12887,Released,Delivered,Released,Delivered
+INBSHIP12888,Released,Delivered,Released,Delivered
+INBSHIP12890,Released,Delivered,Released,Delivered
+INBSHIP12891,Released,Delivered,Released,Delivered
+INBSHIP12892,Released,Delivered,Released,Delivered
+INBSHIP12898,Released,Delivered,Released,Delivered
+INBSHIP12899,Released,Delivered,Released,Delivered
+INBSHIP12900,Released,Delivered,Released,Delivered
+INBSHIP12901,Released,Delivered,Released,Delivered
+INBSHIP12902,Released,Delivered,Released,Delivered
+INBSHIP12904,Released,Delivered,Released,Delivered
+INBSHIP12905,Released,Delivered,Released,Delivered
+INBSHIP12906,Released,Delivered,Released,Delivered
+INBSHIP12908,Released,Delivered,Released,Delivered
+INBSHIP12909,Released,Delivered,Released,Delivered
+INBSHIP12910,Released,Delivered,Released,Delivered
+INBSHIP12911,Released,Delivered,Released,Delivered
+INBSHIP12912,Released,Delivered,Released,Delivered
+INBSHIP12915,Released,Delivered,Released,Delivered
+INBSHIP12916,Released,Delivered,Released,Delivered
+INBSHIP12918,Released,Delivered,Released,Delivered
+INBSHIP12920,Released,Delivered,Released,Delivered
+INBSHIP12921,Released,Delivered,Released,Delivered
+INBSHIP12922,Released,Delivered,Released,Delivered
+INBSHIP12924,Released,Delivered,Released,Delivered
+INBSHIP12926,Released,Delivered,Released,Delivered
+INBSHIP12927,Released,Delivered,Released,Delivered
+INBSHIP12928,Released,Delivered,Released,Delivered
+INBSHIP12929,Released,Delivered,Released,Delivered
+INBSHIP12930,Released,Delivered,Released,Delivered
+INBSHIP12931,Released,Delivered,Released,Delivered
+INBSHIP12935,Released,Delivered,Released,Delivered
+INBSHIP12937,Released,Delivered,Released,Delivered
+INBSHIP12939,Released,Delivered,Released,Delivered
+INBSHIP12940,Released,Delivered,Released,Delivered
+INBSHIP12942,Released,Delivered,Released,Delivered
+INBSHIP12945,Released,Delivered,Released,Delivered
+INBSHIP12947,Released,Delivered,Released,Delivered
+INBSHIP12950,Released,Delivered,Released,Delivered
+INBSHIP12952,Released,Delivered,Released,Delivered
+INBSHIP12953,Released,Delivered,Released,Delivered
+INBSHIP12954,Released,Delivered,Released,Delivered
+INBSHIP12956,Released,Delivered,Released,Delivered
+INBSHIP12957,Released,Delivered,Released,Delivered
+INBSHIP12958,Released,Delivered,Released,Delivered
+INBSHIP12959,Released,Delivered,Released,Delivered
+INBSHIP12960,Released,Delivered,Released,Delivered
+INBSHIP12961,Released,Delivered,Released,Delivered
+INBSHIP12962,Released,Delivered,Released,Delivered
+INBSHIP12963,Released,Delivered,Released,Delivered
+INBSHIP12964,Released,Delivered,Released,Delivered
+INBSHIP12965,Released,Delivered,Released,Delivered
+INBSHIP12966,Released,Delivered,Released,Delivered
+INBSHIP12967,Released,Delivered,Released,Delivered
+INBSHIP12968,Released,Delivered,Released,Delivered
+INBSHIP12969,Released,Delivered,Released,Delivered
+INBSHIP12970,Released,Delivered,Released,Delivered
+INBSHIP12971,Released,Delivered,Released,Delivered
+INBSHIP12972,Released,Delivered,Released,Delivered
+INBSHIP12973,Released,Delivered,Released,Delivered
+INBSHIP12974,Released,Delivered,Released,Delivered
+INBSHIP12975,Released,Delivered,Released,Delivered
+INBSHIP12976,Released,Delivered,Released,Delivered
+INBSHIP12977,Released,Delivered,Released,Delivered
+INBSHIP12979,Released,Delivered,Released,Delivered
+INBSHIP12980,Released,Delivered,Released,Delivered
+INBSHIP12981,Released,Delivered,Released,Delivered
+INBSHIP12982,Released,Delivered,Released,Delivered
+INBSHIP12983,Released,Delivered,Released,Delivered
+INBSHIP12984,Released,Delivered,Released,Delivered
+INBSHIP12985,Released,Delivered,Released,Delivered
+INBSHIP12986,Released,Delivered,Released,Delivered
+INBSHIP12987,Released,Delivered,Released,Delivered
+INBSHIP12988,Released,Delivered,Released,Delivered
+INBSHIP12989,Released,Delivered,Released,Delivered
+INBSHIP12991,Released,Delivered,Released,Delivered
+INBSHIP12992,Released,Delivered,Released,Delivered
+INBSHIP12993,Released,Delivered,Released,Delivered
+INBSHIP12994,Released,Delivered,Released,Delivered
+INBSHIP12995,Released,Delivered,Released,Delivered
+INBSHIP12996,Released,Delivered,Released,Delivered
+INBSHIP12997,Released,Delivered,Released,Delivered
+INBSHIP12998,Released,Delivered,Released,Delivered
+INBSHIP12999,Released,Delivered,Released,Delivered
+INBSHIP13000,Released,Delivered,Released,Delivered
+INBSHIP13001,Released,Delivered,Released,Delivered
+INBSHIP13002,Released,Delivered,Released,Delivered
+INBSHIP13003,Released,Delivered,Released,Delivered
+INBSHIP13004,Released,Delivered,Released,Delivered
+INBSHIP13005,Released,Delivered,Released,Delivered
+INBSHIP13006,Released,Delivered,Released,Delivered
+INBSHIP13007,Released,Delivered,Released,Delivered
+INBSHIP13008,Released,Delivered,Released,Delivered
+INBSHIP13009,Released,Delivered,Released,Delivered
+INBSHIP13010,Released,Delivered,Released,Delivered
+INBSHIP13011,Released,Delivered,Released,Delivered
+INBSHIP13012,Released,Delivered,Released,Delivered
+INBSHIP13013,Released,Delivered,Released,Delivered
+INBSHIP13014,Released,Delivered,Released,Delivered
+INBSHIP13015,Released,Delivered,Released,Delivered
+INBSHIP13016,Released,Delivered,Released,Delivered
+INBSHIP13017,Released,Delivered,Released,Delivered
+INBSHIP13043,Released,Delivered,Released,Delivered
+INBSHIP13062,Released,Delivered,Released,Delivered
+INBSHIP13063,Released,Delivered,Released,Delivered
+INBSHIP13065,Released,Delivered,Released,Delivered
+INBSHIP13066,Released,Delivered,Released,Delivered
+INBSHIP13071,Released,Delivered,Released,Delivered
+INBSHIP13072,Released,Delivered,Released,Delivered
+INBSHIP13073,Released,Delivered,Released,Delivered
+INBSHIP13074,Released,Delivered,Released,Delivered
+INBSHIP13075,Released,Delivered,Released,Delivered
+INBSHIP13076,Released,Delivered,Released,Delivered
+INBSHIP13077,Released,Delivered,Released,Delivered
+INBSHIP13078,Released,Delivered,Released,Delivered
+INBSHIP13079,Released,Delivered,Released,Delivered
+INBSHIP13080,Released,Delivered,Released,Delivered
+INBSHIP13081,Released,Delivered,Released,Delivered
+INBSHIP13082,Released,Delivered,Released,Delivered
+INBSHIP13083,Released,Delivered,Released,Delivered
+INBSHIP13085,Released,Delivered,Released,Delivered
+INBSHIP13086,Released,Delivered,Released,Delivered
+INBSHIP13087,Released,Delivered,Released,Delivered
+INBSHIP13090,Released,Delivered,Released,Delivered
+INBSHIP13091,Released,Delivered,Released,Delivered
+INBSHIP13092,Released,Delivered,Released,Delivered
+INBSHIP13093,Released,Delivered,Released,Delivered
+INBSHIP13094,Released,Delivered,Released,Delivered
+INBSHIP13095,Released,Delivered,Released,Delivered
+INBSHIP13096,Released,Delivered,Released,Delivered
+INBSHIP13097,Released,Delivered,Released,Delivered
+INBSHIP13098,Released,Delivered,Released,Delivered
+INBSHIP13100,Released,Delivered,Released,Delivered
+INBSHIP13103,Released,Delivered,Released,Delivered
+INBSHIP13104,Released,Delivered,Released,Delivered
+INBSHIP13105,Released,Delivered,Released,Delivered
+INBSHIP13106,Released,Delivered,Released,Delivered
+INBSHIP13107,Released,Delivered,Released,Delivered
+INBSHIP13108,Released,Delivered,Released,Delivered
+INBSHIP13109,Released,Delivered,Released,Delivered
+INBSHIP13110,Released,Delivered,Released,Delivered
+INBSHIP13111,Released,Delivered,Released,Delivered
+INBSHIP13112,Released,Delivered,Released,Delivered
+INBSHIP13113,Released,Delivered,Released,Delivered
+INBSHIP13114,Released,Delivered,Released,Delivered
+INBSHIP13115,Released,Delivered,Released,Delivered
+INBSHIP13116,Released,Delivered,Released,Delivered
+INBSHIP13117,Released,Delivered,Released,Delivered
+INBSHIP13118,Released,Delivered,Released,Delivered
+INBSHIP13119,Released,Delivered,Released,Delivered
+INBSHIP13121,Released,Delivered,Released,Delivered
+INBSHIP13122,Released,Delivered,Released,Delivered
+INBSHIP13125,Released,Delivered,Released,Delivered
+INBSHIP13126,Released,Delivered,Released,Delivered
+INBSHIP13127,Released,Delivered,Released,Delivered
+INBSHIP13128,Released,Delivered,Released,Delivered
+INBSHIP13129,Released,Delivered,Released,Delivered
+INBSHIP13130,Released,Delivered,Released,Delivered
+INBSHIP13131,Released,Delivered,Released,Delivered
+INBSHIP13132,Released,Delivered,Released,Delivered
+INBSHIP13133,Released,Delivered,Released,Delivered
+INBSHIP13134,Released,Delivered,Released,Delivered
+INBSHIP13135,Released,Delivered,Released,Delivered
+INBSHIP13136,Released,Delivered,Released,Delivered
+INBSHIP13137,Released,Delivered,Released,Delivered
+INBSHIP13138,Released,Delivered,Released,Delivered
+INBSHIP13139,Released,Delivered,Released,Delivered
+INBSHIP13140,Released,Delivered,Released,Delivered
+INBSHIP13141,Released,Delivered,Released,Delivered
+INBSHIP13142,Released,Delivered,Released,Delivered
+INBSHIP13143,Released,Delivered,Released,Delivered
+INBSHIP13144,Released,Delivered,Released,Delivered
+INBSHIP13145,Released,Delivered,Released,Delivered
+INBSHIP13146,Released,Delivered,Released,Delivered
+INBSHIP13147,Released,Delivered,Released,Delivered
+INBSHIP13148,Released,Delivered,Released,Delivered
+INBSHIP13149,Released,Delivered,Released,Delivered
+INBSHIP13150,Released,Delivered,Released,Delivered
+INBSHIP13151,Released,Delivered,Released,Delivered
+INBSHIP13152,Released,Delivered,Released,Delivered
+INBSHIP13153,Released,Delivered,Released,Delivered
+INBSHIP13154,Released,Delivered,Released,Delivered
+INBSHIP13155,Released,Delivered,Released,Delivered
+INBSHIP13156,Released,Delivered,Released,Delivered
+INBSHIP13157,Released,Delivered,Released,Delivered
+INBSHIP13158,Released,Delivered,Released,Delivered
+INBSHIP13159,Released,Delivered,Released,Delivered
+INBSHIP13160,Released,Delivered,Released,Delivered
+INBSHIP13161,Released,Delivered,Released,Delivered
+INBSHIP13162,Released,Delivered,Released,Delivered
+INBSHIP13163,Released,Delivered,Released,Delivered
+INBSHIP13164,Released,Delivered,Released,Delivered
+INBSHIP13165,Released,Delivered,Released,Delivered
+INBSHIP13167,Released,Delivered,Released,Delivered
+INBSHIP13168,Released,Delivered,Released,Delivered
+INBSHIP13169,Released,Delivered,Released,Delivered
+INBSHIP13170,Released,Delivered,Released,Delivered
+INBSHIP13172,Released,Delivered,Released,Delivered
+INBSHIP13173,Released,Delivered,Released,Delivered
+INBSHIP13174,Released,Delivered,Released,Delivered
+INBSHIP13175,Released,Delivered,Released,Delivered
+INBSHIP13176,Released,Delivered,Released,Delivered
+INBSHIP13177,Released,Delivered,Released,Delivered
+INBSHIP13178,Released,Delivered,Released,Delivered
+INBSHIP13179,Released,Delivered,Released,Delivered
+INBSHIP13180,Released,Delivered,Released,Delivered
+INBSHIP13181,Released,Delivered,Released,Delivered
+INBSHIP13182,Released,Delivered,Released,Delivered
+INBSHIP13183,Released,Delivered,Released,Delivered
+INBSHIP13184,Released,Delivered,Released,Delivered
+INBSHIP13185,Released,Delivered,Released,Delivered
+INBSHIP13186,Released,Delivered,Released,Delivered
+INBSHIP13187,Released,Delivered,Released,Delivered
+INBSHIP13188,Released,Delivered,Released,Delivered
+INBSHIP13189,Released,Delivered,Released,Delivered
+INBSHIP13190,Released,Delivered,Released,Delivered
+INBSHIP13191,Released,Delivered,Released,Delivered
+INBSHIP13192,Released,Delivered,Released,Delivered
+INBSHIP13193,Released,Delivered,Released,Delivered
+INBSHIP13194,Released,Delivered,Released,Delivered
+INBSHIP13195,Released,Delivered,Released,Delivered
+INBSHIP13196,Released,Delivered,Released,Delivered
+INBSHIP13197,Released,Delivered,Released,Delivered
+INBSHIP13219,Released,Delivered,Released,Delivered
+INBSHIP13220,Released,Delivered,Released,Delivered
+INBSHIP13221,Released,Delivered,Released,Delivered
+INBSHIP13222,Released,Delivered,Released,Delivered
+INBSHIP13223,Released,Delivered,Released,Delivered
+INBSHIP13224,Released,Delivered,Released,Delivered
+INBSHIP13225,Released,Delivered,Released,Delivered
+INBSHIP13226,Released,Delivered,Released,Delivered
+INBSHIP13227,Released,Delivered,Released,Delivered
+INBSHIP13228,Released,Delivered,Released,Delivered
+INBSHIP13229,Released,Delivered,Released,Delivered
+INBSHIP13230,Released,In Transit,Released,In Transit
+INBSHIP13231,Released,Delivered,Released,Delivered
+INBSHIP13232,Released,Delivered,Released,Delivered
+INBSHIP13233,Released,Delivered,Released,Delivered
+INBSHIP13236,Released,Delivered,Released,Delivered
+INBSHIP13237,Released,Delivered,Released,Delivered
+INBSHIP13238,Released,Delivered,Released,Delivered
+INBSHIP13239,Released,Delivered,Released,Delivered
+INBSHIP13240,Released,Delivered,Released,Delivered
+INBSHIP13241,Released,Delivered,Released,Delivered
+INBSHIP13242,Released,Delivered,Released,Delivered
+INBSHIP13243,Released,Delivered,Released,Delivered
+INBSHIP13244,Released,Delivered,Released,Delivered
+INBSHIP13245,Released,Delivered,Released,Delivered
+INBSHIP13246,Released,Delivered,Released,Delivered
+INBSHIP13247,Released,Delivered,Released,Delivered
+INBSHIP13248,Released,Delivered,Released,Delivered
+INBSHIP13250,Released,Delivered,Released,Delivered
+INBSHIP13251,Released,Delivered,Released,Delivered
+INBSHIP13253,Released,Delivered,Released,Delivered
+INBSHIP13254,Released,Delivered,Released,Delivered
+INBSHIP13256,Released,Delivered,Released,Delivered
+INBSHIP13257,Released,Delivered,Released,Delivered
+INBSHIP13260,Released,Delivered,Released,Delivered
+INBSHIP13261,Released,Delivered,Released,Delivered
+INBSHIP13262,Released,Delivered,Released,Delivered
+INBSHIP13263,Released,Delivered,Released,Delivered
+INBSHIP13264,Released,Delivered,Released,Delivered
+INBSHIP13265,Released,Delivered,Released,Delivered
+INBSHIP13266,Released,Delivered,Released,Delivered
+INBSHIP13267,Released,Delivered,Released,Delivered
+INBSHIP13268,Released,Delivered,Released,Delivered
+INBSHIP13269,Released,Delivered,Released,Delivered
+INBSHIP13270,Released,Delivered,Released,Delivered
+INBSHIP13271,Released,Delivered,Released,Delivered
+INBSHIP13272,Released,Delivered,Released,Delivered
+INBSHIP13273,Released,Delivered,Released,Delivered
+INBSHIP13274,Released,Delivered,Released,Delivered
+INBSHIP13275,Released,Delivered,Released,Delivered
+INBSHIP13276,Released,Delivered,Released,Delivered
+INBSHIP13277,Released,Delivered,Released,Delivered
+INBSHIP13278,Released,Delivered,Released,Delivered
+INBSHIP13279,Released,Delivered,Released,Delivered
+INBSHIP13280,Released,Delivered,Released,Delivered
+INBSHIP13281,Released,Delivered,Released,Delivered
+INBSHIP13282,Released,Delivered,Released,Delivered
+INBSHIP13283,Released,Delivered,Released,Delivered
+INBSHIP13284,Released,Delivered,Released,Delivered
+INBSHIP13285,Released,Delivered,Released,Delivered
+INBSHIP13286,Released,Delivered,Released,Delivered
+INBSHIP13287,Released,Delivered,Released,Delivered
+INBSHIP13288,Released,Delivered,Released,Delivered
+INBSHIP13290,Released,Delivered,Released,Delivered
+INBSHIP13291,Released,Delivered,Released,Delivered
+INBSHIP13292,Released,Delivered,Released,Delivered
+INBSHIP13293,Released,Delivered,Released,Delivered
+INBSHIP13294,Released,Delivered,Released,Delivered
+INBSHIP13295,Released,Delivered,Released,Delivered
+INBSHIP13296,Released,Delivered,Released,Delivered
+INBSHIP13297,Released,Delivered,Released,Delivered
+INBSHIP13298,Released,Delivered,Released,Delivered
+INBSHIP13299,Released,Delivered,Released,Delivered
+INBSHIP13300,Released,Delivered,Released,Delivered
+INBSHIP13301,Released,Delivered,Released,Delivered
+INBSHIP13302,Released,Delivered,Released,Delivered
+INBSHIP13303,Released,Delivered,Released,Delivered
+INBSHIP13304,Released,Delivered,Released,Delivered
+INBSHIP13308,Released,Delivered,Released,Delivered
+INBSHIP13309,Released,Delivered,Released,Delivered
+INBSHIP13310,Released,Delivered,Released,Delivered
+INBSHIP13311,Released,Delivered,Released,Delivered
+INBSHIP13312,Released,Delivered,Released,Delivered
+INBSHIP13313,Released,Delivered,Released,Delivered
+INBSHIP13314,Released,Delivered,Released,Delivered
+INBSHIP13315,Released,Delivered,Released,Delivered
+INBSHIP13316,Released,Delivered,Released,Delivered
+INBSHIP13317,Released,Delivered,Released,Delivered
+INBSHIP13318,Released,Delivered,Released,Delivered
+INBSHIP13319,Released,Delivered,Released,Delivered
+INBSHIP13320,Released,Delivered,Released,Delivered
+INBSHIP13321,Released,Delivered,Released,Delivered
+INBSHIP13322,Released,Delivered,Released,Delivered
+INBSHIP13323,Released,Delivered,Released,Delivered
+INBSHIP13324,Released,Delivered,Released,Delivered
+INBSHIP13325,Released,Delivered,Released,Delivered
+INBSHIP13327,Released,Delivered,Released,Delivered
+INBSHIP13328,Released,Delivered,Released,Delivered
+INBSHIP13329,Released,Delivered,Released,Delivered
+INBSHIP13330,Released,Delivered,Released,Delivered
+INBSHIP13331,Released,Delivered,Released,Delivered
+INBSHIP13332,Released,Delivered,Released,Delivered
+INBSHIP13333,Released,Delivered,Released,Delivered
+INBSHIP13334,Released,Delivered,Released,Delivered
+INBSHIP13335,Released,Delivered,Released,Delivered
+INBSHIP13336,Released,Delivered,Released,Delivered
+INBSHIP13337,Released,Delivered,Released,Delivered
+INBSHIP13338,Released,Delivered,Released,Delivered
+INBSHIP13339,Released,Delivered,Released,Delivered
+INBSHIP13340,Released,Delivered,Released,Delivered
+INBSHIP13341,Released,Delivered,Released,Delivered
+INBSHIP13342,Released,Delivered,Released,Delivered
+INBSHIP13344,Released,Delivered,Released,Delivered
+INBSHIP13346,Released,Delivered,Released,Delivered
+INBSHIP13347,Released,Delivered,Released,Delivered
+INBSHIP13348,Released,Delivered,Released,Delivered
+INBSHIP13350,Released,Delivered,Released,Delivered
+INBSHIP13351,Released,Delivered,Released,Delivered
+INBSHIP13352,Released,Delivered,Released,Delivered
+INBSHIP13353,Released,Delivered,Released,Delivered
+INBSHIP13355,Released,Delivered,Released,Delivered
+INBSHIP13356,Released,Delivered,Released,Delivered
+INBSHIP13357,Released,Delivered,Released,Delivered
+INBSHIP13358,Released,Delivered,Released,Delivered
+INBSHIP13359,Released,Delivered,Released,Delivered
+INBSHIP13360,Released,Delivered,Released,Delivered
+INBSHIP13361,Released,Delivered,Released,Delivered
+INBSHIP13363,Released,Delivered,Released,Delivered
+INBSHIP13364,Released,Delivered,Released,Delivered
+INBSHIP13365,Released,Delivered,Released,Delivered
+INBSHIP13366,Released,Delivered,Released,Delivered
+INBSHIP13367,Released,Delivered,Released,Delivered
+INBSHIP13368,Released,Delivered,Released,Delivered
+INBSHIP13369,Released,Delivered,Released,Delivered
+INBSHIP13370,Released,Delivered,Released,Delivered
+INBSHIP13371,Released,Delivered,Released,Delivered
+INBSHIP13372,Released,Delivered,Released,Delivered
+INBSHIP13373,Released,Delivered,Released,Delivered
+INBSHIP13374,Released,Delivered,Released,Delivered
+INBSHIP13375,Released,Delivered,Released,Delivered
+INBSHIP13376,Released,Delivered,Released,Delivered
+INBSHIP13377,Released,Delivered,Released,Delivered
+INBSHIP13378,Released,Delivered,Released,Delivered
+INBSHIP13379,Released,Delivered,Released,Delivered
+INBSHIP13380,Released,Delivered,Released,Delivered
+INBSHIP13381,Released,Delivered,Released,Delivered
+INBSHIP13382,Released,Delivered,Released,Delivered
+INBSHIP13383,Released,Delivered,Released,Delivered
+INBSHIP13384,Released,Delivered,Released,Delivered
+INBSHIP13385,Released,Delivered,Released,Delivered
+INBSHIP13386,Released,Delivered,Released,Delivered
+INBSHIP13387,Released,Delivered,Released,Delivered
+INBSHIP13388,Released,Delivered,Released,Delivered
+INBSHIP13389,Released,Delivered,Released,Delivered
+INBSHIP13390,Released,Delivered,Released,Delivered
+INBSHIP13391,Released,Delivered,Released,Delivered
+INBSHIP13392,Released,Delivered,Released,Delivered
+INBSHIP13393,Released,Delivered,Released,Delivered
+INBSHIP13394,Released,Delivered,Released,Delivered
+INBSHIP13395,Released,Delivered,Released,Delivered
+INBSHIP13396,Released,Delivered,Released,Delivered
+INBSHIP13397,Released,Delivered,Released,Delivered
+INBSHIP13398,Released,Delivered,Released,Delivered
+INBSHIP13399,Released,Delivered,Released,Delivered
+INBSHIP13400,Released,Delivered,Released,Delivered
+INBSHIP13402,Released,Delivered,Released,Delivered
+INBSHIP13403,Released,Delivered,Released,Delivered
+INBSHIP13404,Released,Delivered,Released,Delivered
+INBSHIP13405,Released,Delivered,Released,Delivered
+INBSHIP13406,Released,Delivered,Released,Delivered
+INBSHIP13407,Released,Delivered,Released,Delivered
+INBSHIP13408,Released,Delivered,Released,Delivered
+INBSHIP13409,Released,Delivered,Released,Delivered
+INBSHIP13410,Released,Delivered,Released,Delivered
+INBSHIP13411,Released,Delivered,Released,Delivered
+INBSHIP13412,Released,Delivered,Released,Delivered
+INBSHIP13413,Released,Delivered,Released,Delivered
+INBSHIP13414,Released,Delivered,Released,Delivered
+INBSHIP13415,Released,Delivered,Released,Delivered
+INBSHIP13416,Released,Delivered,Released,Delivered
+INBSHIP13417,Released,Delivered,Released,Delivered
+INBSHIP13418,Released,Delivered,Released,Delivered
+INBSHIP13419,Released,Delivered,Released,Delivered
+INBSHIP13420,Released,Delivered,Released,Delivered
+INBSHIP13421,Released,Delivered,Released,Delivered
+INBSHIP13422,Released,Delivered,Released,Delivered
+INBSHIP13423,Released,Delivered,Released,Delivered
+INBSHIP13424,Released,Delivered,Released,Delivered
+INBSHIP13425,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13426,Released,Delivered,Released,Delivered
+INBSHIP13427,Released,Delivered,Released,Delivered
+INBSHIP13428,Released,Delivered,Released,Delivered
+INBSHIP13429,Released,Delivered,Released,Delivered
+INBSHIP13430,Released,Delivered,Released,Delivered
+INBSHIP13431,Released,Appointment Awaited - AMZ,Released,Appointment Awaited - AMZ
+INBSHIP13432,Released,Delivered,Released,Delivered
+INBSHIP13433,Released,Delivered,Released,Delivered
+INBSHIP13434,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13435,Released,Delivered,Released,Delivered
+INBSHIP13436,Released,Delivered,Released,Delivered
+INBSHIP13437,Released,In Transit,Released,In Transit
+INBSHIP13438,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13439,Released,Delivered,Released,Delivered
+INBSHIP13440,Released,Delivered,Released,Delivered
+INBSHIP13441,Released,Delivered,Released,Delivered
+INBSHIP13442,Released,Delivered,Released,Delivered
+INBSHIP13443,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13444,Released,In Transit,Released,In Transit
+INBSHIP13445,Released,Delivered,Released,Delivered
+INBSHIP13446,Released,Delivered,Released,Delivered
+INBSHIP13447,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13448,Released,Delivered,Released,Delivered
+INBSHIP13449,Released,Delivered,Released,Delivered
+INBSHIP13450,Released,Delivered,Released,Delivered
+INBSHIP13451,Released,Delivered,Released,Delivered
+INBSHIP13452,Released,Delivered,Released,Delivered
+INBSHIP13453,Released,Delivered,Released,Delivered
+INBSHIP13454,Released,Delivered,Released,Delivered
+INBSHIP13455,Released,Delivered,Released,Delivered
+INBSHIP13456,Released,Delivered,Released,Delivered
+INBSHIP13457,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13458,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13459,Released,Delivered,Released,Delivered
+INBSHIP13461,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13463,Released,Delivered,Released,Delivered
+INBSHIP13464,Released,Delivered,Released,Delivered
+INBSHIP13465,Released,Delivered,Released,Delivered
+INBSHIP13466,Released,Delivered,Released,Delivered
+INBSHIP13469,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13470,Released,Delivered,Released,Delivered
+INBSHIP13472,Released,Delivered,Released,Delivered
+INBSHIP13473,Released,Delivered,Released,Delivered
+INBSHIP13476,Released,In Transit,Released,In Transit
+INBSHIP13478,Released,Delivered,Released,Delivered
+INBSHIP13479,Released,Delivered,Released,Delivered
+INBSHIP13480,Released,Delivered,Released,Delivered
+INBSHIP13481,Released,Delivered,Released,Delivered
+INBSHIP13482,Released,Delivered,Released,Delivered
+INBSHIP13483,Released,Delivered,Released,Delivered
+INBSHIP13484,Released,Delivered,Released,Delivered
+INBSHIP13485,Released,Delivered,Released,Delivered
+INBSHIP13486,Released,Delivered,Released,Delivered
+INBSHIP13488,Released,Delivered,Released,Delivered
+INBSHIP13489,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13490,Released,Delivered,Released,Delivered
+INBSHIP13491,Released,Delivered,Released,Delivered
+INBSHIP13493,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13494,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13495,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13496,Released,Delivered,Released,Delivered
+INBSHIP13497,Released,Delivered,Released,Delivered
+INBSHIP13498,Released,Delivered,Released,Delivered
+INBSHIP13499,Released,Delivered,Released,Delivered
+INBSHIP13500,Released,Delivered,Released,Delivered
+INBSHIP13501,Released,Delivered,Released,Delivered
+INBSHIP13502,Released,Delivered,Released,Delivered
+INBSHIP13503,Released,In Transit,Released,In Transit
+INBSHIP13505,Released,Delivered,Released,Delivered
+INBSHIP13506,Released,Delivered,Released,Delivered
+INBSHIP13510,Released,Delivered,Released,Delivered
+INBSHIP13514,Released,Delivered,Released,Delivered
+INBSHIP13515,Released,Delivered,Released,Delivered
+INBSHIP13516,Released,Delivered,Released,Delivered
+INBSHIP13517,Released,Delivered,Released,Delivered
+INBSHIP13518,Released,Delivered,Released,Delivered
+INBSHIP13519,Released,Delivered,Released,Delivered
+INBSHIP13520,Released,Delivered,Released,Delivered
+INBSHIP13521,Released,Delivered,Released,Delivered
+INBSHIP13522,Released,Delivered,Released,Delivered
+INBSHIP13523,Released,In Transit,Released,In Transit
+INBSHIP13524,Released,Delivered,Released,Delivered
+INBSHIP13525,Released,In Transit,Released,In Transit
+INBSHIP13526,Released,Delivered,Released,Delivered
+INBSHIP13527,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13528,Released,Delivered,Released,Delivered
+INBSHIP13529,Released,Delivered,Released,Delivered
+INBSHIP13530,Released,Delivered,Released,Delivered
+INBSHIP13531,Released,Delivered,Released,Delivered
+INBSHIP13532,Released,Delivered,Released,Delivered
+INBSHIP13533,Released,Delivered,Released,Delivered
+INBSHIP13535,Released,Delivered,Released,Delivered
+INBSHIP13536,Released,Delivered,Released,Delivered
+INBSHIP13537,Released,Delivered,Released,Delivered
+INBSHIP13538,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13539,Released,In Transit,Released,In Transit
+INBSHIP13540,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13541,Released,Delivered,Released,Delivered
+INBSHIP13542,Released,Delivered,Released,Delivered
+INBSHIP13543,Released,Delivered,Released,Delivered
+INBSHIP13544,Released,Delivered,Released,Delivered
+INBSHIP13545,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13551,Released,In Transit,Released,In Transit
+INBSHIP13553,Not Released,In Transit,Not Released,In Transit
+INBSHIP13555,Released,Delivered,Released,Delivered
+INBSHIP13561,Released,Delivered,Released,Delivered
+INBSHIP13562,Released,Delivered,Released,Delivered
+INBSHIP13563,Released,In Transit,Released,In Transit
+INBSHIP13566,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13567,Released,Delivered,Released,Delivered
+INBSHIP13570,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13572,Released,Delivered,Released,Delivered
+INBSHIP13573,Released,Delivered,Released,Delivered
+INBSHIP13574,Released,Delivered,Released,Delivered
+INBSHIP13575,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13576,Released,Delivered,Released,Delivered
+INBSHIP13577,Released,Delivered,Released,Delivered
+INBSHIP13578,Released,Delivered,Released,Delivered
+INBSHIP13579,Released,Delivered,Released,Delivered
+INBSHIP13580,Released,Delivered,Released,Delivered
+INBSHIP13581,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13582,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13583,Released,Delivered,Released,Delivered
+INBSHIP13584,Released,Delivered,Released,Delivered
+INBSHIP13586,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13587,Released,Delivered,Released,Delivered
+INBSHIP13588,Released,Delivered,Released,Delivered
+INBSHIP13590,Released,Delivered,Released,Delivered
+INBSHIP13592,Released,Delivered,Released,Delivered
+INBSHIP13593,Released,Delivered,Released,Delivered
+INBSHIP13594,Released,In Transit,Released,In Transit
+INBSHIP13595,Released,Delivered,Released,Delivered
+INBSHIP13597,Released,Delivered,Released,Delivered
+INBSHIP13600,Released,Delivered,Released,Delivered
+INBSHIP13601,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13604,Released,Delivered,Released,Delivered
+INBSHIP13605,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13607,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13608,Released,Delivered,Released,Delivered
+INBSHIP13609,Released,Delivered,Released,Delivered
+INBSHIP13610,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13611,Released,Delivered,Released,Delivered
+INBSHIP13615,Not Released,In Transit,Not Released,In Transit
+INBSHIP13616,Released,In Transit,Released,In Transit
+INBSHIP13617,Released,Delivered,Released,Delivered
+INBSHIP13618,Released,Delivered,Released,Delivered
+INBSHIP13620,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13621,Not Released,In Transit,Not Released,In Transit
+INBSHIP13623,Released,Delivered,Released,Delivered
+INBSHIP13624,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13625,Released,Delivered,Released,Delivered
+INBSHIP13628,Released,In Transit,Released,In Transit
+INBSHIP13629,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13630,Released,Delivered,Released,Delivered
+INBSHIP13631,Released,Delivered,Released,Delivered
+INBSHIP13632,Released,Delivered,Released,Delivered
+INBSHIP13633,Released,Delivered,Released,Delivered
+INBSHIP13634,Released,Delivered,Released,Delivered
+INBSHIP13635,Released,Delivered,Released,Delivered
+INBSHIP13636,Released,Delivered,Released,Delivered
+INBSHIP13637,Not Released,In Transit,Not Released,In Transit
+INBSHIP13638,Released,Delivered,Released,Delivered
+INBSHIP13639,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13640,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13641,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13642,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13643,Released,Delivered,Released,Delivered
+INBSHIP13645,Not Released,In Transit,Not Released,In Transit
+INBSHIP13646,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13647,Released,Delivered,Released,Delivered
+INBSHIP13648,Not Released,In Transit,Not Released,In Transit
+INBSHIP13650,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13651,Not Released,Discharge from Port Awaited,Not Released,Discharge from Port Awaited
+INBSHIP13652,Released,Delivered,Released,Delivered
+INBSHIP13653,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13654,Released,In Transit,Released,In Transit
+INBSHIP13655,Released,Delivered,Released,Delivered
+INBSHIP13657,Released,Delivered,Released,Delivered
+INBSHIP13658,Not Released,In Transit,Not Released,In Transit
+INBSHIP13659,Released,Delivered,Released,Delivered
+INBSHIP13660,Released,Delivered,Released,Delivered
+INBSHIP13661,Released,Delivered,Released,Delivered
+INBSHIP13662,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13663,Not Released,In Transit,Not Released,In Transit
+INBSHIP13664,Released,Delivered,Released,Delivered
+INBSHIP13665,Released,Delivered,Released,Delivered
+INBSHIP13666,Released,Delivered,Released,Delivered
+INBSHIP13668,Not Released,Discharge from Port Awaited,Not Released,Discharge from Port Awaited
+INBSHIP13669,Released,Delivered,Released,Delivered
+INBSHIP13670,Released,Delivered,Released,Delivered
+INBSHIP13671,Released,Delivered,Released,Delivered
+INBSHIP13672,Released,Delivered,Released,Delivered
+INBSHIP13673,Released,Appointment Awaited - 3PL,Released,Appointment Awaited - 3PL
+INBSHIP13674,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13675,Released,Delivered,Released,Delivered
+INBSHIP13676,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13677,Released,Delivered,Released,Delivered
+INBSHIP13678,Released,In Transit,Released,In Transit
+INBSHIP13679,Released,Delivered,Released,Delivered
+INBSHIP13680,Released,Delivered,Released,Delivered
+INBSHIP13681,Released,Delivered,Released,Delivered
+INBSHIP13682,Not Released,In Transit,Not Released,In Transit
+INBSHIP13683,Released,In Transit,Released,In Transit
+INBSHIP13684,Not Released,In Transit,Not Released,In Transit
+INBSHIP13685,Released,In Transit,Released,In Transit
+INBSHIP13686,Released,In Transit,Released,In Transit
+INBSHIP13687,Released,Delivered,Released,Delivered
+INBSHIP13688,Released,In Transit,Released,In Transit
+INBSHIP13689,Released,Delivered,Released,Delivered
+INBSHIP13690,Released,Delivered,Released,Delivered
+INBSHIP13691,Not Released,In Transit,Not Released,In Transit
+INBSHIP13694,Released,In Transit,Released,In Transit
+INBSHIP13695,Not Released,Discharge from Port Awaited,Not Released,Discharge from Port Awaited
+INBSHIP13696,Released,In Transit,Released,In Transit
+INBSHIP13698,Released,Delivered,Released,Delivered
+INBSHIP13699,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13700,Released,Delivered,Released,Delivered
+INBSHIP13701,Not Released,In Transit,Not Released,In Transit
+INBSHIP13702,Released,Delivered,Released,Delivered
+INBSHIP13703,Released,Delivered,Released,Delivered
+INBSHIP13704,Released,Delivered,Released,Delivered
+INBSHIP13705,Released,In Transit,Released,In Transit
+INBSHIP13706,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13707,Released,In Transit,Released,In Transit
+INBSHIP13708,Released,In Transit,Released,In Transit
+INBSHIP13709,Released,Appointment Awaited - 3PL,Released,Appointment Awaited - 3PL
+INBSHIP13710,Not Released,In Transit,Not Released,In Transit
+INBSHIP13711,Released,Appointment Awaited - 3PL,Released,Appointment Awaited - 3PL
+INBSHIP13712,Released,Delivered,Released,Delivered
+INBSHIP13713,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13714,Not Released,In Transit,Not Released,In Transit
+INBSHIP13715,Not Released,In Transit,Not Released,In Transit
+INBSHIP13716,Released,In Transit,Released,In Transit
+INBSHIP13717,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13718,Released,In Transit,Released,In Transit
+INBSHIP13719,Not Released,In Transit,Not Released,In Transit
+INBSHIP13720,Not Released,In Transit,Not Released,In Transit
+INBSHIP13721,Not Released,In Transit,Not Released,In Transit
+INBSHIP13722,Not Released,In Transit,Not Released,In Transit
+INBSHIP13724,Released,In Transit,Released,In Transit
+INBSHIP13725,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13726,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13727,Released,In Transit,Released,In Transit
+INBSHIP13728,Not Released,In Transit,Not Released,In Transit
+INBSHIP13729,Released,Appointment Awaited - 3PL,Released,Appointment Awaited - 3PL
+INBSHIP13730,Released,Delivered,Released,Delivered
+INBSHIP13731,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13733,Not Released,In Transit,Not Released,In Transit
+INBSHIP13734,Not Released,In Transit,Not Released,In Transit
+INBSHIP13735,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13736,Released,Delivered,Released,Delivered
+INBSHIP13738,Released,Delivered,Released,Delivered
+INBSHIP13739,Released,In Transit,Released,In Transit
+INBSHIP13740,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13742,Not Released,In Transit,Not Released,In Transit
+INBSHIP13743,Released,In Transit,Released,In Transit
+INBSHIP13744,Not Released,In Transit,Not Released,In Transit
+INBSHIP13745,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13746,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13747,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP13748,Released,Delivered,Released,Delivered
+INBSHIP13749,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13750,Released,In Transit,Released,In Transit
+INBSHIP13751,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13752,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13753,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13754,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13755,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13757,Released,In Transit,Released,In Transit
+INBSHIP13758,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13759,Released,In Transit,Released,In Transit
+INBSHIP13760,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13762,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13763,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13764,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13765,Not Released,In Transit,Not Released,In Transit
+INBSHIP13766,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13767,Released,In Transit,Released,In Transit
+INBSHIP13768,Released,In Transit,Released,In Transit
+INBSHIP13769,Released,In Transit,Released,In Transit
+INBSHIP13770,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13771,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13772,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13773,Not Released,In Transit,Not Released,In Transit
+INBSHIP13774,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13775,Released,Delivered,Released,Delivered
+INBSHIP13776,Released,Delivered,Released,Delivered
+INBSHIP13777,Not Released,Discharge from Port Awaited,Not Released,Discharge from Port Awaited
+INBSHIP13779,Released,In Transit,Released,In Transit
+INBSHIP13782,Released,In Transit,Released,In Transit
+INBSHIP13784,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13785,Released,In Transit,Released,In Transit
+INBSHIP13789,Not Released,In Transit,Not Released,In Transit
+INBSHIP13791,Released,In Transit,Released,In Transit
+INBSHIP13792,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13793,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13794,Not Released,In Transit,Not Released,In Transit
+INBSHIP13795,Not Released,In Transit,Not Released,In Transit
+INBSHIP13796,Not Released,In Transit,Not Released,In Transit
+INBSHIP13797,Released,In Transit,Released,In Transit
+INBSHIP13798,Not Released,In Transit,Not Released,In Transit
+INBSHIP13799,Not Released,In Transit,Not Released,In Transit
+INBSHIP13800,Not Released,In Transit,Not Released,In Transit
+INBSHIP13801,Not Released,In Transit,Not Released,In Transit
+INBSHIP13802,Released,Delivered,Released,Delivered
+INBSHIP13803,Not Released,In Transit,Not Released,In Transit
+INBSHIP13804,Released,In Transit,Released,In Transit
+INBSHIP13805,Not Released,In Transit,Not Released,In Transit
+INBSHIP13806,Released,In Transit,Released,In Transit
+INBSHIP13808,Released,In Transit,Released,In Transit
+INBSHIP13809,Not Released,In Transit,Not Released,In Transit
+INBSHIP13810,Not Released,In Transit,Not Released,In Transit
+INBSHIP13811,Not Released,In Transit,Not Released,In Transit
+INBSHIP13812,Not Released,In Transit,Not Released,In Transit
+INBSHIP13813,Released,In Transit,Released,In Transit
+INBSHIP13814,Released,Delivered,Released,Delivered
+INBSHIP13815,Not Released,In Transit,Not Released,In Transit
+INBSHIP13816,Not Released,In Transit,Not Released,In Transit
+INBSHIP13817,Released,Delivered,Released,Delivered
+INBSHIP13818,Not Released,Discharge from Port Awaited,Not Released,Discharge from Port Awaited
+INBSHIP13819,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13820,Not Released,In Transit,Not Released,In Transit
+INBSHIP13821,Not Released,In Transit,Not Released,In Transit
+INBSHIP13822,Released,In Transit,Released,In Transit
+INBSHIP13823,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13824,Released,In Transit,Released,In Transit
+INBSHIP13826,Released,Delivered,Released,Delivered
+INBSHIP13827,Not Released,In Transit,Not Released,In Transit
+INBSHIP13828,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13829,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13830,Not Released,In Transit,Not Released,In Transit
+INBSHIP13831,Released,In Transit,Released,In Transit
+INBSHIP13832,Released,In Transit,Released,In Transit
+INBSHIP13833,Released,Delivered,Released,Delivered
+INBSHIP13834,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13835,Released,In Transit,Released,In Transit
+INBSHIP13836,Not Released,In Transit,Not Released,In Transit
+INBSHIP13837,Released,In Transit,Released,In Transit
+INBSHIP13838,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP13840,Released,In Transit,Released,In Transit
+INBSHIP13841,Released,In Transit,Released,In Transit
+INBSHIP13842,Not Released,In Transit,Not Released,In Transit
+INBSHIP13843,Released,In Transit,Released,In Transit
+INBSHIP13844,Released,In Transit,Released,In Transit
+INBSHIP13845,Not Released,In Transit,Not Released,In Transit
+INBSHIP13846,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13847,Not Released,In Transit,Not Released,In Transit
+INBSHIP13848,Released,In Transit,Released,In Transit
+INBSHIP13849,Released,In Transit,Released,In Transit
+INBSHIP13850,Not Released,In Transit,Not Released,In Transit
+INBSHIP13851,Released,In Transit,Released,In Transit
+INBSHIP13852,Not Released,In Transit,Not Released,In Transit
+INBSHIP13853,Released,In Transit,Released,In Transit
+INBSHIP13854,Released,In Transit,Released,In Transit
+INBSHIP13855,Not Released,In Transit,Not Released,In Transit
+INBSHIP13856,Not Released,In Transit,Not Released,In Transit
+INBSHIP13857,Released,In Transit,Released,In Transit
+INBSHIP13858,Not Released,In Transit,Not Released,In Transit
+INBSHIP13859,Released,In Transit,Released,In Transit
+INBSHIP13860,Not Released,In Transit,Not Released,In Transit
+INBSHIP13861,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13862,Released,In Transit,Released,In Transit
+INBSHIP13863,Not Released,In Transit,Not Released,In Transit
+INBSHIP13869,Not Released,In Transit,Not Released,In Transit
+INBSHIP13870,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13871,Released,Discharge from Port Awaited,Released,Discharge from Port Awaited
+INBSHIP13872,Released,In Transit,Released,In Transit
+INBSHIP13873,Released,In Transit,Released,In Transit
+INBSHIP13874,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13875,Released,In Transit,Released,In Transit
+INBSHIP13876,Released,In Transit,Released,In Transit
+INBSHIP13877,Released,In Transit,Released,In Transit
+INBSHIP13878,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13879,Released,In Transit,Released,In Transit
+INBSHIP13880,Released,In Transit,Released,In Transit
+INBSHIP13881,Released,In Transit,Released,In Transit
+INBSHIP13882,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13883,Released,Not Released from CFS,Released,Not Released from CFS
+INBSHIP13884,Not Released,In Transit,Not Released,In Transit
+INBSHIP13885,Not Released,In Transit,Not Released,In Transit
+INBSHIP13886,Not Released,In Transit,Not Released,In Transit
+INBSHIP13888,Released,In Transit,Released,In Transit
+INBSHIP13890,Not Released,In Transit,Not Released,In Transit
+INBSHIP13891,Not Released,In Transit,Not Released,In Transit
+INBSHIP13892,Released,In Transit,Released,In Transit
+INBSHIP13894,Not Released,In Transit,Not Released,In Transit
+INBSHIP13896,Not Released,In Transit,Not Released,In Transit
+INBSHIP13900,Not Released,In Transit,Not Released,In Transit
+INBSHIP13901,Not Released,In Transit,Not Released,In Transit
+INBSHIP13902,Not Released,In Transit,Not Released,In Transit
+INBSHIP13903,Not Released,In Transit,Not Released,In Transit
+INBSHIP13904,Released,In Transit,Released,In Transit
+INBSHIP13905,Not Released,In Transit,Not Released,In Transit
+INBSHIP13906,Released,In Transit,Released,In Transit
+INBSHIP13907,Not Released,In Transit,Not Released,In Transit
+INBSHIP13908,Not Released,In Transit,Not Released,In Transit
+INBSHIP13909,Released,In Transit,Released,In Transit
+INBSHIP13910,Not Released,In Transit,Not Released,In Transit
+INBSHIP13912,Not Released,In Transit,Not Released,In Transit
+INBSHIP13913,Released,In Transit,Released,In Transit
+INBSHIP13914,Not Released,In Transit,Not Released,In Transit
+INBSHIP13915,Released,In Transit,Released,In Transit
+INBSHIP13916,Not Released,In Transit,Not Released,In Transit
+INBSHIP13917,Not Released,In Transit,Not Released,In Transit
+INBSHIP13918,Not Released,In Transit,Not Released,In Transit
+INBSHIP13920,Released,Delivered,Released,Delivered
+INBSHIP13921,Released,In Transit,Released,In Transit
+INBSHIP13922,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP13923,Not Released,In Transit,Not Released,In Transit
+INBSHIP13925,Not Released,In Transit,Not Released,In Transit
+INBSHIP13927,Not Released,In Transit,Not Released,In Transit
+INBSHIP13928,Released,In Transit,Released,In Transit
+INBSHIP13929,Not Released,In Transit,Not Released,In Transit
+INBSHIP13930,Not Released,In Transit,Not Released,In Transit
+INBSHIP13931,Not Released,In Transit,Not Released,In Transit
+INBSHIP13932,Not Released,In Transit,Not Released,In Transit
+INBSHIP13933,Released,Delivered,Released,Delivered
+INBSHIP13934,Released,In Transit,Released,In Transit
+INBSHIP13935,Released,In Transit,Released,In Transit
+INBSHIP13936,Not Released,In Transit,Not Released,In Transit
+INBSHIP13937,Released,In Transit,Released,In Transit
+INBSHIP13938,Not Released,In Transit,Not Released,In Transit
+INBSHIP13939,Released,In Transit,Released,In Transit
+INBSHIP13940,Not Released,In Transit,Not Released,In Transit
+INBSHIP13941,Not Released,In Transit,Not Released,In Transit
+INBSHIP13942,Not Released,In Transit,Not Released,In Transit
+INBSHIP13943,Not Released,In Transit,Not Released,In Transit
+INBSHIP13944,Not Released,In Transit,Not Released,In Transit
+INBSHIP13947,Not Released,In Transit,Not Released,In Transit
+INBSHIP13948,Not Released,In Transit,Not Released,In Transit
+INBSHIP13949,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP13954,Not Released,In Transit,Not Released,In Transit
+INBSHIP13956,Not Released,In Transit,Not Released,In Transit
+INBSHIP13957,Not Released,In Transit,Not Released,In Transit
+INBSHIP13959,Not Released,In Transit,Not Released,In Transit
+INBSHIP13960,Not Released,In Transit,Not Released,In Transit
+INBSHIP13974,Not Released,In Transit,Not Released,In Transit
+INBSHIP13976,Not Released,In Transit,Not Released,In Transit
+INBSHIP13977,Not Released,In Transit,Not Released,In Transit
+INBSHIP13979,Not Released,In Transit,Not Released,In Transit
+INBSHIP13980,Not Released,In Transit,Not Released,In Transit
+INBSHIP13982,Not Released,In Transit,Not Released,In Transit
+INBSHIP13983,Not Released,In Transit,Not Released,In Transit
+INBSHIP13984,Not Released,In Transit,Not Released,In Transit
+INBSHIP13986,Released,In Transit,Released,In Transit
+INBSHIP13987,Released,In Transit,Released,In Transit
+INBSHIP13996,Not Released,In Transit,Not Released,In Transit
+INBSHIP13998,Not Released,In Transit,Not Released,In Transit
+INBSHIP14004,Released,In Transit,Released,In Transit
+INBSHIP14005,Released,In Transit,Released,In Transit
+INBSHIP14006,Released,In Transit,Released,In Transit
+INBSHIP14023,Released,Delivered,Released,Delivered
+INBSHIP14031,Released,Delivered,Released,Delivered
+INBSHIP14032,Not Released,In Transit,Not Released,In Transit
+INBSHIP14033,Not Released,In Transit,Not Released,In Transit
+INBSHIP14034,Not Released,In Transit,Not Released,In Transit
+INBSHIP14035,Not Released,In Transit,Not Released,In Transit
+INBSHIP14036,Not Released,In Transit,Not Released,In Transit
+INBSHIP14037,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP14038,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP14039,Not Released,In Transit,Not Released,In Transit
+INBSHIP14040,Released,Appointment Confirmed,Released,Appointment Confirmed
+INBSHIP14041,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP14042,Not Released,In Transit,Not Released,In Transit
+INBSHIP14043,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14044,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14045,Not Released,In Transit,Not Released,In Transit
+INBSHIP14046,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14047,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14048,Not Released,In Transit,Not Released,In Transit
+INBSHIP14049,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14050,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14051,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14053,Released,In Transit,Released,In Transit
+INBSHIP14054,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14055,Released,In Transit,Released,In Transit
+INBSHIP14056,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14057,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14058,Not Released,In Transit,Not Released,In Transit
+INBSHIP14059,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14060,Not Released,In Transit,Not Released,In Transit
+INBSHIP14061,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14063,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14064,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14065,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14066,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14067,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP14068,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14069,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP14070,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14071,Released,,Released,No FFW Telex Blocker Mentioned
+INBSHIP14072,Not Released,In Transit,Not Released,In Transit
+INBSHIP14073,Not Released,In Transit,Not Released,In Transit
+INBSHIP14074,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14075,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14076,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14077,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14078,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14079,Not Released,In Transit,Not Released,In Transit
+INBSHIP14080,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14081,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14082,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14083,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14084,Not Released,In Transit,Not Released,In Transit
+INBSHIP14085,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14086,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14087,Not Released,In Transit,Not Released,In Transit
+INBSHIP14088,Released,In Transit,Released,In Transit
+INBSHIP14089,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14090,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14091,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14092,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14093,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14094,Not Released,,Not Released,No FFW Telex Blocker Mentioned
+INBSHIP14095,Not Released,,Not Released,No FFW Telex Blocker Mentioned
